@@ -1,0 +1,18 @@
+[
+  {
+    "id": "propulsion-v1",
+    "title": "Propulsion thruster RPM and command mismatch",
+    "text": "Sustained low actual RPM with a stable nonzero command can indicate a propulsion problem. First exclude reversal, saturation and startup transients. Compare the affected thruster with the others and inspect thrust. The project's command_steady_rpm assumes a 400 rad/s full-scale model; it is not an independent tachometer or a universal motor characteristic. Recommendations are inspection steps, not automatic control commands.",
+    "source": "ros2_ws/src/auv_diagnostics/auv_diagnostics/monitoring.py",
+    "scope": "Stonefish project thruster configuration only",
+    "score": 0.3042903097250923
+  },
+  {
+    "id": "normal-transients-v1",
+    "title": "Normal operation and thruster transients",
+    "text": "A command change can cause an RPM change without a fault. Compare the command and actual RPM over a settled interval. Signed RPM represents direction. Missing or stale measurements do not establish normal operation. Aggregate statistics can conceal brief faults; inspect the time series when necessary.",
+    "source": "docs/diagnostic-integration.md#справочные-материалы",
+    "scope": "Project test model, engineering guidance, requires review",
+    "score": 0.21213203435596426
+  }
+]

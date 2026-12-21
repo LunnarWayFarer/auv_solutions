@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "run_id": "propulsion-channel-experiment",
+  "vehicle_id": "auv_01",
+  "window_id": "w0001",
+  "window": {
+    "start_s": 5.0,
+    "end_s": 10.0,
+    "clock_domain": "ros_wall"
+  },
+  "frame_id": "map_enu",
+  "body_frame_id": "body_frd",
+  "status": "ok",
+  "data_quality": {
+    "sample_count": 50,
+    "window_complete": true,
+    "missing_sources": [],
+    "stale_sources": []
+  },
+  "features": {
+    "depth_m": {
+      "valid": true,
+      "mean": 5.0,
+      "min": 5.0,
+      "max": 5.0,
+      "change": 0.0,
+      "unit": "m"
+    },
+    "thrusters": {
+      "horizontal_left": {
+        "rpm": {
+          "valid": true,
+          "mean": 1145.9102730230327,
+          "min": 1145.867620849247,
+          "max": 1145.9155878531767,
+          "change": 0.04796700392967068,
+          "unit": "rpm"
+        },
+        "command": {
+          "valid": true,
+          "mean": 0.30000000000000027,
+          "min": 0.3,
+          "max": 0.3,
+          "change": 0.0,
+          "unit": "normalized"
+        },
+        "thrust_n": {
+          "valid": true,
+          "mean": 5.759946545907452,
+          "min": 5.759517768962109,
+          "max": 5.759999975787421,
+          "change": 0.0004822068253123035,
+          "unit": "N"
+        },
+        "torque_nm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "N m"
+        },
+        "command_steady_rpm": {
+          "valid": true,
+          "mean": 1145.9155902616471,
+          "min": 1145.9155902616465,
+          "max": 1145.9155902616465,
+          "change": 0.0,
+          "unit": "rpm"
+        }
+      },
+      "horizontal_right": {
+        "rpm": {
+          "valid": true,
+          "mean": 1145.9102730230327,
+          "min": 1145.867620849247,
+          "max": 1145.9155878531767,
+          "change": 0.04796700392967068,
+          "unit": "rpm"
+        },
+        "command": {
+          "valid": true,
+          "mean": 0.30000000000000027,
+          "min": 0.3,
+          "max": 0.3,
+          "change": 0.0,
+          "unit": "normalized"
+        },
+        "thrust_n": {
+          "valid": true,
+          "mean": 5.759946545907452,
+          "min": 5.759517768962109,
+          "max": 5.759999975787421,
+          "change": 0.0004822068253123035,
+          "unit": "N"
+        },
+        "torque_nm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "N m"
+        },
+        "command_steady_rpm": {
+          "valid": true,
+          "mean": 1145.9155902616471,
+          "min": 1145.9155902616465,
+          "max": 1145.9155902616465,
+          "change": 0.0,
+          "unit": "rpm"
+        }
+      },
+      "vertical_front": {
+        "rpm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "rpm"
+        },
+        "command": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "normalized"
+        },
+        "thrust_n": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "N"
+        },
+        "torque_nm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "N m"
+        },
+        "command_steady_rpm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "rpm"
+        }
+      },
+      "vertical_rear": {
+        "rpm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "rpm"
+        },
+        "command": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "normalized"
+        },
+        "thrust_n": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "N"
+        },
+        "torque_nm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "N m"
+        },
+        "command_steady_rpm": {
+          "valid": true,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "change": 0.0,
+          "unit": "rpm"
+        }
+      }
+    },
+    "orientation_last_xyzw": [
+      0.7071067787141108,
+      0.7071067836589844,
+      1.2902344134311812e-09,
+      -1.2902344029968424e-09
+    ],
+    "orientation_change_rad": 0.0,
+    "navigation_displacement_m": 0.7405429079670952,
+    "dvl_speed_m_s": {
+      "valid": true,
+      "mean": 0.1566448888680048,
+      "min": 0.11797604589479127,
+      "max": 0.1892167257375696,
+      "change": 0.07124067984277832,
+      "unit": "m/s"
+    },
+    "position_prediction_residual_m": {
+      "valid": false,
+      "reason": "no_valid_measurements",
+      "mean": null,
+      "min": null,
+      "max": null,
+      "change": null,
+      "unit": "m"
+    },
+    "navigation_dead_reckoning_residual_m": {
+      "valid": true,
+      "mean": 0.034737325540644265,
+      "min": 0.0,
+      "max": 0.055582651444421365,
+      "change": 0.04264425753824018,
+      "unit": "m"
+    },
+    "communication": {}
+  },
+  "observations": [
+    {
+      "feature": "depth_m",
+      "value": 5.0,
+      "unit": "m",
+      "description": "Средняя глубина за окно."
+    }
+  ],
+  "summary": "Обработано 50 записей. Средняя глубина 5.00 м. Обязательные источники доступны.",
+  "limitations": [
+    "Диагноз формирует отдельный диагностический агент.",
+    "Прогноз движения отсутствует, если нет независимого эталона.",
+    "Локальный отсчёт по DVL привязан к начальной навигационной оценке и не обнаруживает постоянное начальное смещение.",
+    "Расчётные установившиеся RPM относятся к модели 400 рад/с. Переходные процессы оцениваются отдельно."
+  ]
+}

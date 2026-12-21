@@ -25,5 +25,11 @@ setup(
         "report_recorder = auv_diagnostics.nodes:recorder_main",
         "auv_demo = auv_diagnostics.demo:main",
         "auv_monitor = auv_diagnostics.monitoring:main",
+        "monitoring_agent = auv_diagnostics.diagnostic_nodes:monitor_main",
+        "diagnostic_agent = auv_diagnostics.diagnostic_nodes:diagnostic_main",
+        "diagnostic_report_recorder = auv_diagnostics.diagnostic_nodes:recorder_main",
+        "auv_diagnose = auv_diagnostics.diagnostic:main",
+        "diagnostic_api = auv_diagnostics.api:main",
+        "operator_feedback = auv_diagnostics.operator_feedback:main",
     ]},
 )

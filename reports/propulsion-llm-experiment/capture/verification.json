@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "four_monitoring_windows": true,
+    "normal_data_complete": true,
+    "fault_data_complete": true,
+    "rpm_fell_in_physics": true,
+    "request_unchanged": true
+  },
+  "normal_rpm_mean": 1145.9102730230327,
+  "failed_rpm_mean": 0.005204281385538099,
+  "sensor_sample_count": 202,
+  "llm_inference_tested": false
+}

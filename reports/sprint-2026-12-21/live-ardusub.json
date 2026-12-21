@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "five_windows_received": true,
+    "one_report_per_window": true,
+    "native_sensor_rows_transmitted": true,
+    "imu_native_rate_preserved": true
+  },
+  "sensor_series_counts": {
+    "w0000": {
+      "pressure": 49,
+      "imu": 250,
+      "dvl": 49,
+      "navigation": 49,
+      "thruster_state": 499
+    },
+    "w0001": {
+      "pressure": 51,
+      "imu": 249,
+      "dvl": 51,
+      "navigation": 51,
+      "thruster_state": 494
+    },
+    "w0002": {
+      "pressure": 50,
+      "imu": 249,
+      "dvl": 50,
+      "navigation": 50,
+      "thruster_state": 494
+    },
+    "w0003": {
+      "pressure": 49,
+      "imu": 249,
+      "dvl": 49,
+      "navigation": 49,
+      "thruster_state": 492
+    },
+    "w0004": {
+      "pressure": 51,
+      "imu": 249,
+      "dvl": 51,
+      "navigation": 51,
+      "thruster_state": 494
+    }
+  },
+  "report_statuses": {
+    "w0000": "ok",
+    "w0001": "ok",
+    "w0002": "ok",
+    "w0003": "ok",
+    "w0004": "ok"
+  },
+  "real_simulation": true,
+  "real_llm_tested": false,
+  "fault_scenarios": false,
+  "window_seconds": 5,
+  "scope": "ArduSub manual exercise and live monitoring/integration reports"
+}

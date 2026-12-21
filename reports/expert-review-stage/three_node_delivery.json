@@ -1,0 +1,48 @@
+{
+  "scope": "logical_network_replay",
+  "links": [
+    {
+      "sender": "auv_01",
+      "receiver": "monitor",
+      "sent_count": 100,
+      "received_unique_count": 100,
+      "pdr": 1.0,
+      "loss_pct": 0.0,
+      "latency_mean_ms": 99.9999999999998
+    },
+    {
+      "sender": "auv_02",
+      "receiver": "monitor",
+      "sent_count": 100,
+      "received_unique_count": 59,
+      "pdr": 0.59,
+      "loss_pct": 41.0,
+      "latency_mean_ms": 99.99999999999977
+    },
+    {
+      "sender": "auv_03",
+      "receiver": "monitor",
+      "sent_count": 100,
+      "received_unique_count": 100,
+      "pdr": 1.0,
+      "loss_pct": 0.0,
+      "latency_mean_ms": 99.9999999999998
+    }
+  ],
+  "observed_events": [
+    {
+      "stamp_s": 3.91,
+      "node": "auv_02",
+      "event": "node_unreachable",
+      "reason": "message_timeout",
+      "receiver": "monitor"
+    },
+    {
+      "stamp_s": 6.1,
+      "node": "auv_02",
+      "event": "node_reachable",
+      "receiver": "monitor"
+    }
+  ],
+  "seed": 1
+}

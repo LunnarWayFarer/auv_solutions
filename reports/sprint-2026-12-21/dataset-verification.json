@@ -1,0 +1,231 @@
+{
+  "cases": 32,
+  "fresh_runs": 26,
+  "windows": 128,
+  "source_groups": 26,
+  "hashes_verified": 765,
+  "label_review_done_by_human": false,
+  "all_input_contracts_valid": true,
+  "grouped_evaluation_splits": {
+    "run-35e64db4a86f": "calibration",
+    "run-1a664c8a4440": "calibration",
+    "run-599089f3c9c2": "calibration",
+    "run-39f1f2d267eb": "calibration",
+    "run-243e75381f80": "test",
+    "run-a14f20c6b960": "test",
+    "run-2a6aad221330": "test",
+    "run-94211a0f5467": "test",
+    "run-db1c28bc7cc6": "test",
+    "run-6cd7976bcca6": "test",
+    "run-a305fc251075": "test",
+    "run-3cea25d6a891": "test",
+    "run-6ed056f1dd48": "test",
+    "run-831188b95947": "test",
+    "run-9a95989bef07": "test",
+    "run-43266e07990f": "test",
+    "run-87548b9646b5": "test",
+    "run-82baefacf45b": "test",
+    "run-fc3ead10382a": "test",
+    "run-e46572473d14": "test",
+    "run-49a714bf9749": "test",
+    "run-b2c45f5a4435": "test",
+    "run-52acc19c9754": "test",
+    "run-0fe118433df3": "test",
+    "run-571402fe8bca": "test",
+    "run-e46186e8dde8": "test"
+  },
+  "results": [
+    {
+      "case_id": "normal_0.2",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_0.3",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_0.45",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_vertical",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_deceleration",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_reverse",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_2",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_3",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_4",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_5",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "horizontal_right_stop_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "horizontal_right_stop_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "horizontal_right_partial_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "horizontal_right_partial_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_front_stop_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_front_stop_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_front_partial_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_front_partial_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_rear_stop_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_rear_stop_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_rear_partial_0",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "vertical_rear_partial_1",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "horizontal_left_stop",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "horizontal_left_partial",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_0.3_delay",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_0.3_loss",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_0.3_link_outage",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "normal_0.3_node_outage",
+      "windows": 4,
+      "split": "calibration",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_2_delay",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    },
+    {
+      "case_id": "navigation_2_loss",
+      "windows": 4,
+      "split": "test",
+      "all_inputs_and_reports_valid": true
+    }
+  ]
+}

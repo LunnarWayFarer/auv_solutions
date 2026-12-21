@@ -1,0 +1,12 @@
+{
+  "fault_start_s": 10,
+  "fault_type": "propulsion",
+  "affected_thruster": "horizontal_left",
+  "injection": "actuator channel receives zero; upstream request remains 0.3",
+  "scope": "drive-channel failure, not simulated mechanical damage",
+  "control_windows": {
+    "w0001": "normal",
+    "w0003": "propulsion"
+  },
+  "autopilot": "test controller; ArduSub not running in this experiment"
+}

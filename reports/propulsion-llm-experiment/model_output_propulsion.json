@@ -1,0 +1,21 @@
+{
+  "anomaly_type": "propulsion",
+  "confidence": null,
+  "evidence": [
+    {
+      "field": "features.thrusters.horizontal_left.rpm.change",
+      "value": -0.04796700384713308
+    },
+    {
+      "field": "features.thrusters.horizontal_right.rpm.change",
+      "value": 7.935341272968799e-11
+    }
+  ],
+  "recommendations": [
+    "Inspect the thrusters for any signs of reverse rotation or saturation."
+  ],
+  "rag_references": [
+    "propulsion-v1",
+    "normal-transients-v1"
+  ]
+}

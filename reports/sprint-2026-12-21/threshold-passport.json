@@ -1,0 +1,55 @@
+{
+  "status": "provisional_engineering_thresholds_not_literature_approved",
+  "unchanged_before_test_runs": true,
+  "thresholds": {
+    "propulsion_relative_rpm_error": {
+      "value": 0.4,
+      "unit": "fraction",
+      "condition": "abs(command.change)<0.05 and abs(expected_rpm)>300",
+      "reference": "400 rad/s full-scale project motor model"
+    },
+    "navigation_residual_mean": {
+      "value": 1.0,
+      "unit": "m",
+      "reference": "DVL integration from first valid run position, five-second mean",
+      "limitation": "Small or short faults and initial offsets can be missed"
+    },
+    "communication_loss": {
+      "value": 10,
+      "unit": "percent",
+      "reference": "sent vs uniquely received delivery counters"
+    },
+    "communication_delay": {
+      "value": 500,
+      "unit": "ms",
+      "reference": "mean send/receive delay in one clock domain"
+    }
+  },
+  "measurements": "normal-error-levels.json",
+  "literature_justification": "pending_Murad",
+  "conditions": [
+    "No threshold retuning on the reported test cases.",
+    "Normal-run deviations support only these simulator conditions.",
+    "A sample standard deviation alone does not establish an operating threshold."
+  ],
+  "scene_noise_configuration": {
+    "pressure": {
+      "configuration": "noise block absent; default not established here"
+    },
+    "imu": {
+      "angle": "0 0 0",
+      "angular_velocity": "0",
+      "linear_acceleration": "0",
+      "yaw_drift": "0"
+    },
+    "dvl": {
+      "configuration": "noise block absent; default not established here"
+    },
+    "navigation": {
+      "position": "0.01",
+      "velocity": "0.005",
+      "angle": "0",
+      "angular_velocity": "0"
+    }
+  }
+}

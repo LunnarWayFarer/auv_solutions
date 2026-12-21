@@ -1,0 +1,14 @@
+{
+  "model": "qwen2.5:1.5b",
+  "warmup_reply": {
+    "ok": true
+  },
+  "warmup_ms": 129.04958299986902,
+  "repeats": 3,
+  "temperature": 0,
+  "num_ctx": 8192,
+  "colleague_full_agent": false,
+  "rag_backend": "lexical",
+  "acceptance_accuracy_measured": false,
+  "knowledge_sha256": "5c7d98d5f735635feb8bfde545542b2bb9f5c6ec535adf2f606f4d9308f3e409"
+}

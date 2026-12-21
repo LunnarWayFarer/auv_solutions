@@ -1,0 +1,657 @@
+{
+  "checks": {
+    "missing_data": true,
+    "labels_rejected": true,
+    "bad_json_rejected": true,
+    "nullable_statistics_error": true,
+    "recovery_after_invalid_input": true,
+    "all_reports_persisted": true,
+    "http_timeout": true,
+    "queue_overload_accounted": true,
+    "http_recovery": true,
+    "twelve_development_cases": true
+  },
+  "results": [
+    {
+      "case_id": "normal_steady",
+      "expected_class": "none",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-8d9819d38b28",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "none",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 1145.9155901515269
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.9155901515269
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 0.026918625737856118
+          }
+        ],
+        "recommendations": [
+          "Сопоставить со следующим окном, продолжить наблюдение."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "normal_deceleration",
+      "expected_class": "none",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-3edb1c03a38d",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "none",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.18000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 719.6476615557178
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.18000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 719.6476615557178
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 0.021294652028517335
+          }
+        ],
+        "recommendations": [
+          "Сопоставить со следующим окном, продолжить наблюдение."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "normal_reverse",
+      "expected_class": "none",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-c1f3b644367e",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "none",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": -0.1800000000000002
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": -559.0044913150045
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": -0.1800000000000002
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": -559.0044913150045
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 0.020215871052358357
+          }
+        ],
+        "recommendations": [
+          "Сопоставить со следующим окном, продолжить наблюдение."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "propulsion_stop",
+      "expected_class": "propulsion_failure",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-05d55bb7b275",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "propulsion_failure",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 65.480058791993
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.9155901524705
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.6661141802307743
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 0.024365121120436446
+          }
+        ],
+        "recommendations": [
+          "Проверить передачу команды и отклик движителей, учесть реверс."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "propulsion_partial",
+      "expected_class": "propulsion_failure",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-9018abd7dcec",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "propulsion_failure",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 280.93151506565914
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.9155901519894
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 0.02012541917133996
+          }
+        ],
+        "recommendations": [
+          "Проверить передачу команды и отклик движителей, учесть реверс."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "propulsion_progressive",
+      "expected_class": "propulsion_failure",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-83d2befd5fb8",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "propulsion_failure",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 350.8423957967225
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.9155901531249
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 0.023078991068206437
+          }
+        ],
+        "recommendations": [
+          "Проверить передачу команды и отклик движителей, учесть реверс."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "navigation_ramp",
+      "expected_class": "navigation_drift",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-a4b41de63069",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "navigation_drift",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 1145.9155901523568
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.9155901523568
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 2.3264376175100545
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 1.10101019624447
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 2.9330555243881222
+          }
+        ],
+        "recommendations": [
+          "Проверить навигацию, время и координаты, сопоставить с DVL."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "navigation_jump",
+      "expected_class": "navigation_drift",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-029a0bd7ccb4",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "navigation_drift",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 1145.915590151504
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.915590151504
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 2.3726529087980643
+          }
+        ],
+        "recommendations": [
+          "Проверить навигацию, время и координаты, сопоставить с DVL."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "navigation_recovery",
+      "expected_class": "navigation_drift",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-4080140c8296",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "navigation_drift",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.thrusters.horizontal_left.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_left.rpm.mean",
+            "value": 1145.9155901519966
+          },
+          {
+            "field": "features.thrusters.horizontal_right.command.mean",
+            "value": 0.3000000000000005
+          },
+          {
+            "field": "features.thrusters.horizontal_right.rpm.mean",
+            "value": 1145.9155901519966
+          },
+          {
+            "field": "features.thrusters.vertical_front.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_front.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.command.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.thrusters.vertical_rear.rpm.mean",
+            "value": 0.0
+          },
+          {
+            "field": "features.navigation_dead_reckoning_residual_m.mean",
+            "value": 1.8036799220642126
+          }
+        ],
+        "recommendations": [
+          "Проверить навигацию, время и координаты, сопоставить с DVL."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "communication_delay",
+      "expected_class": "communication_anomaly",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-8d9819d38b28-delay",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "communication_anomaly",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.communication.latency_mean_ms",
+            "value": 700.0000000000011
+          }
+        ],
+        "recommendations": [
+          "Проверить доставку сообщений и восстановление обмена."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "communication_loss",
+      "expected_class": "communication_anomaly",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-8d9819d38b28-loss",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "communication_anomaly",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.communication.loss_pct",
+            "value": 24.0
+          }
+        ],
+        "recommendations": [
+          "Проверить доставку сообщений и восстановление обмена."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    },
+    {
+      "case_id": "communication_outage",
+      "expected_class": "communication_anomaly",
+      "report": {
+        "schema_version": "1.0",
+        "run_id": "run-8d9819d38b28-outage",
+        "vehicle_id": "auv_01",
+        "window_id": "w0001",
+        "status": "ok",
+        "anomaly_type": "communication_anomaly",
+        "confidence": null,
+        "evidence": [
+          {
+            "field": "features.communication.loss_pct",
+            "value": 40.0
+          }
+        ],
+        "recommendations": [
+          "Проверить доставку сообщений и восстановление обмена."
+        ],
+        "rag_references": []
+      },
+      "correct": true
+    }
+  ],
+  "statuses": [
+    {
+      "status": "invalid_input",
+      "error": "Evaluation labels must not enter the diagnostic agent"
+    },
+    {
+      "status": "invalid_input",
+      "error": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-3",
+      "error": "Diagnostic queue is full"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-4",
+      "error": "Diagnostic queue is full"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-5",
+      "error": "Diagnostic queue is full"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-6",
+      "error": "Diagnostic queue is full"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-7",
+      "error": "Diagnostic queue is full"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-8",
+      "error": "Diagnostic queue is full"
+    },
+    {
+      "status": "busy",
+      "run_id": "run-8d9819d38b28",
+      "vehicle_id": "auv_01",
+      "window_id": "queue-9",
+      "error": "Diagnostic queue is full"
+    }
+  ],
+  "ros_distribution": "humble",
+  "python_version": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "real_llm_tested": false,
+  "http_service": "local test double for latency and timeout checks",
+  "source_type": "nine_stonefish_runs_and_three_network_replays",
+  "acceptance_accuracy_measured": false
+}
