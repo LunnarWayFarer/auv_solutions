@@ -1,0 +1,4275 @@
+{
+  "schema_version": "1.0",
+  "run_id": "propulsion-channel-experiment",
+  "vehicle_id": "auv_01",
+  "window_id": "w0000",
+  "frame_id": "map_enu",
+  "body_frame_id": "body_frd",
+  "window": {
+    "start_s": 0.0,
+    "end_s": 5.0,
+    "clock_domain": "ros_wall"
+  },
+  "clock_origin_ros_s": 1793388857.516674,
+  "complete": true,
+  "acceleration_includes_gravity": true,
+  "source_rates_hz": {
+    "pressure": 10,
+    "imu": 50,
+    "dvl": 10,
+    "navigation": 10,
+    "thruster_state": 100
+  },
+  "samples": [
+    {
+      "stamp_s": 0.004336833953857422,
+      "stamp_ros_s": 1793388857.5210109,
+      "sequence": 0,
+      "sources_age_s": {
+        "thruster_state": 0.005845308303833008,
+        "imu": 0.017237186431884766,
+        "pressure": 0.006148099899291992,
+        "dvl": 0.006052255630493164,
+        "navigation": 0.005997180938720703
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        -0.0
+      ],
+      "angular_velocity_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "linear_acceleration_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "position_estimate_m": [
+        -0.006914685078056964,
+        -0.010046085046967057,
+        -5.024749475508148
+      ],
+      "dvl_velocity_body_m_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dvl_altitude_m": 14.999999999999178,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.10182332992553711,
+      "stamp_ros_s": 1793388857.618413,
+      "sequence": 1,
+      "sources_age_s": {
+        "thruster_state": 0.005684614181518555,
+        "imu": 0.016526460647583008,
+        "pressure": 0.005743980407714844,
+        "dvl": 0.005716085433959961,
+        "navigation": 0.00570225715637207
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811865476,
+        0.7071067811865476,
+        3.7995286772213177e-28,
+        -3.7995286772213177e-28
+      ],
+      "angular_velocity_rad_s": [
+        -4.539064488756559e-53,
+        6.430958935336263e-26,
+        -2.925139324335582e-25
+      ],
+      "linear_acceleration_m_s2": [
+        0.0008239526388773186,
+        2.410176254156276e-30,
+        -9.81
+      ],
+      "position_estimate_m": [
+        -0.01546051900327728,
+        -0.012377896825371356,
+        -4.998676166772439
+      ],
+      "dvl_velocity_body_m_s": [
+        3.737244066738719e-05,
+        1.3892291306983988e-30,
+        -5.886832471982366e-32
+      ],
+      "dvl_altitude_m": 14.999999999998003,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 190.5110312909489,
+          "thrust_n": 0.1592052859971833,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 190.5110312909489,
+          "thrust_n": 0.1592052859971833,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.20021319389343262,
+      "stamp_ros_s": 1793388857.716795,
+      "sequence": 2,
+      "sources_age_s": {
+        "thruster_state": 0.0021986961364746094,
+        "imu": 0.013704299926757812,
+        "pressure": 0.002347707748413086,
+        "dvl": 0.002267122268676758,
+        "navigation": 0.0022351741790771484
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811865458,
+        0.7071067811865493,
+        1.1629498905551663e-16,
+        -1.1629498764039163e-16
+      ],
+      "angular_velocity_rad_s": [
+        -3.148917638522557e-23,
+        5.441955052408327e-14,
+        -2.3114739132632667e-13
+      ],
+      "linear_acceleration_m_s2": [
+        0.003413655091127862,
+        7.835300170744882e-18,
+        -9.81
+      ],
+      "position_estimate_m": [
+        0.0010769653768918825,
+        -0.011222486119840612,
+        -5.017459835769872
+      ],
+      "dvl_velocity_body_m_s": [
+        0.0002789721943884226,
+        1.4361009002260174e-18,
+        4.508473113415238e-19
+      ],
+      "dvl_altitude_m": 14.999999999999089,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 365.2805055502996,
+          "thrust_n": 0.5852888055301568,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 365.2805055502996,
+          "thrust_n": 0.5852888055301568,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.3022196292877197,
+      "stamp_ros_s": 1793388857.8189614,
+      "sequence": 3,
+      "sources_age_s": {
+        "thruster_state": 0.010191679000854492,
+        "imu": 0.010249137878417969,
+        "pressure": 0.10451412200927734,
+        "dvl": 0.10443353652954102,
+        "navigation": 0.1044015884399414
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811865405,
+        0.7071067811865547,
+        8.930649936434597e-15,
+        -8.930649902188314e-15
+      ],
+      "angular_velocity_rad_s": [
+        -4.411965396179623e-22,
+        2.6141381460761583e-13,
+        6.688417503382749e-14
+      ],
+      "linear_acceleration_m_s2": [
+        0.006816031799897901,
+        -5.96782387831946e-18,
+        -9.81
+      ],
+      "position_estimate_m": [
+        0.0010769653768918825,
+        -0.011222486119840612,
+        -5.017459835769872
+      ],
+      "dvl_velocity_body_m_s": [
+        0.0002789721943884226,
+        1.4361009002260174e-18,
+        4.508473113415238e-19
+      ],
+      "dvl_altitude_m": 14.999999999999089,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 495.06283534328077,
+          "thrust_n": 1.0750728069891855,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 495.06283534328077,
+          "thrust_n": 1.0750728069891855,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.4000523090362549,
+      "stamp_ros_s": 1793388857.9167151,
+      "sequence": 4,
+      "sources_age_s": {
+        "thruster_state": 0.0033354759216308594,
+        "imu": 0.014201164245605469,
+        "pressure": 0.0034966468811035156,
+        "dvl": 0.0034303665161132812,
+        "navigation": 0.003406524658203125
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781186603,
+        0.7071067811864922,
+        2.3649892070770633e-14,
+        -2.3649891860228296e-14
+      ],
+      "angular_velocity_rad_s": [
+        -1.4511286796275759e-21,
+        7.697818737254058e-13,
+        2.961629100931274e-12
+      ],
+      "linear_acceleration_m_s2": [
+        0.010423190860740011,
+        -2.8407457294983636e-16,
+        -9.81
+      ],
+      "position_estimate_m": [
+        -0.010118812995064768,
+        -7.373983503268028e-06,
+        -5.016806426622876
+      ],
+      "dvl_velocity_body_m_s": [
+        0.001753295818837733,
+        -2.84801314423499e-16,
+        1.0964938635696764e-16
+      ],
+      "dvl_altitude_m": 14.99999999999852,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 624.7573846766375,
+          "thrust_n": 1.712142957130254,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 624.7573846766375,
+          "thrust_n": 1.712142957130254,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.5009827613830566,
+      "stamp_ros_s": 1793388858.0175729,
+      "sequence": 5,
+      "sources_age_s": {
+        "thruster_state": 0.012984275817871094,
+        "imu": 0.013060569763183594,
+        "pressure": 0.0006327629089355469,
+        "dvl": 0.10428810119628906,
+        "navigation": 0.1042642593383789
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811868333,
+        0.7071067811862618,
+        9.684421224099764e-14,
+        -9.684421211854972e-14
+      ],
+      "angular_velocity_rad_s": [
+        5.810056392466446e-21,
+        2.005475285281105e-12,
+        7.5650620352679e-12
+      ],
+      "linear_acceleration_m_s2": [
+        0.013892476330165219,
+        -8.147373417197401e-16,
+        -9.81
+      ],
+      "position_estimate_m": [
+        -0.010118812995064768,
+        -7.373983503268028e-06,
+        -5.016806426622876
+      ],
+      "dvl_velocity_body_m_s": [
+        0.001753295818837733,
+        -2.84801314423499e-16,
+        1.0964938635696764e-16
+      ],
+      "dvl_altitude_m": 14.99999999999852,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 711.4011026393811,
+          "thrust_n": 2.2199658579373462,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 711.4011026393811,
+          "thrust_n": 2.2199658579373462,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.600616455078125,
+      "stamp_ros_s": 1793388858.1173708,
+      "sequence": 6,
+      "sources_age_s": {
+        "thruster_state": 0.00947713851928711,
+        "imu": 0.009544610977172852,
+        "pressure": 0.10043072700500488,
+        "dvl": 0.10037732124328613,
+        "navigation": 0.10035467147827148
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811872576,
+        0.7071067811858375,
+        3.0113118634371134e-13,
+        -3.0113118507415374e-13
+      ],
+      "angular_velocity_rad_s": [
+        -4.003040694701929e-20,
+        9.088423583841995e-12,
+        1.0342719793572008e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.01704578247889311,
+        -8.405809318295034e-16,
+        -9.809999999999999
+      ],
+      "position_estimate_m": [
+        0.004411555068926496,
+        0.003891527212984232,
+        -4.978235297355576
+      ],
+      "dvl_velocity_body_m_s": [
+        0.003022047012877726,
+        -2.027012024917393e-15,
+        6.537356077155521e-16
+      ],
+      "dvl_altitude_m": 14.999999999996856,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 790.8856182268179,
+          "thrust_n": 2.7437502915964593,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 790.8856182268179,
+          "thrust_n": 2.7437502915964593,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.700096845626831,
+      "stamp_ros_s": 1793388858.216696,
+      "sequence": 7,
+      "sources_age_s": {
+        "thruster_state": 0.012883901596069336,
+        "imu": 0.012965679168701172,
+        "pressure": 0.0017592906951904297,
+        "dvl": 0.001689910888671875,
+        "navigation": 0.0016629695892333984
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781187742,
+        0.7071067811853532,
+        8.293350751937709e-13,
+        -8.293350719733833e-13
+      ],
+      "angular_velocity_rad_s": [
+        -4.367539130576943e-20,
+        1.8300421660849518e-11,
+        1.339292357193814e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.01980558184584494,
+        -4.996629191640231e-16,
+        -9.809999999999999
+      ],
+      "position_estimate_m": [
+        0.017147610040037037,
+        -0.01412906937967655,
+        -5.004454585677903
+      ],
+      "dvl_velocity_body_m_s": [
+        0.006503447720097889,
+        -1.456447422552277e-14,
+        1.219361484883789e-14
+      ],
+      "dvl_altitude_m": 14.999999999983803,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 855.8302544819421,
+          "thrust_n": 3.2128651489204287,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 855.8302544819421,
+          "thrust_n": 3.2128651489204287,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.8015873432159424,
+      "stamp_ros_s": 1793388858.3182902,
+      "sequence": 8,
+      "sources_age_s": {
+        "thruster_state": 0.014334678649902344,
+        "imu": 0.014509439468383789,
+        "pressure": 0.0009217262268066406,
+        "dvl": 0.10328412055969238,
+        "navigation": 0.1032571792602539
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811885948,
+        0.7071067811845003,
+        1.5164169232749126e-12,
+        -1.5164169170305861e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.698631676761024e-20,
+        2.2759235484686508e-11,
+        2.8692614257749007e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.02215391260113983,
+        -1.4435843559641072e-15,
+        -9.81
+      ],
+      "position_estimate_m": [
+        0.017147610040037037,
+        -0.01412906937967655,
+        -5.004454585677903
+      ],
+      "dvl_velocity_body_m_s": [
+        0.006503447720097889,
+        -1.456447422552277e-14,
+        1.219361484883789e-14
+      ],
+      "dvl_altitude_m": 14.999999999983803,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 908.8947507192072,
+          "thrust_n": 3.623634765267356,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 908.8947507192072,
+          "thrust_n": 3.623634765267356,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 0.9037299156188965,
+      "stamp_ros_s": 1793388858.4203937,
+      "sequence": 9,
+      "sources_age_s": {
+        "thruster_state": 0.006876230239868164,
+        "imu": 0.018106460571289062,
+        "pressure": 0.0070841312408447266,
+        "dvl": 0.006967067718505859,
+        "navigation": 0.00693511962890625
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811899173,
+        0.7071067811831779,
+        2.4301686937883336e-12,
+        -2.4301686826192442e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.6413041202205462e-19,
+        3.081250034205489e-11,
+        5.112786700239825e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.024106405126472608,
+        -1.9205013244114018e-15,
+        -9.810000000000002
+      ],
+      "position_estimate_m": [
+        -0.012025159421065117,
+        0.003910565194213323,
+        -4.986730470797169
+      ],
+      "dvl_velocity_body_m_s": [
+        0.010981546546435494,
+        -7.321400307494978e-14,
+        5.319918603741214e-14
+      ],
+      "dvl_altitude_m": 14.99999999995402,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 956.1255732589789,
+          "thrust_n": 4.0100251452377575,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 956.1255732589789,
+          "thrust_n": 4.0100251452377575,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.0012857913970947,
+      "stamp_ros_s": 1793388858.5181084,
+      "sequence": 10,
+      "sources_age_s": {
+        "thruster_state": 0.007128000259399414,
+        "imu": 0.007218122482299805,
+        "pressure": 0.10479879379272461,
+        "dvl": 0.10468173027038574,
+        "navigation": 0.10464978218078613
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811922485,
+        0.7071067811808467,
+        3.479023483631405e-12,
+        -3.4790234662552294e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.630833424202399e-19,
+        2.7967527026294083e-11,
+        9.47586610155415e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.02569602610340875,
+        -2.315230264293041e-15,
+        -9.810000000000008
+      ],
+      "position_estimate_m": [
+        -0.012025159421065117,
+        0.003910565194213323,
+        -4.986730470797169
+      ],
+      "dvl_velocity_body_m_s": [
+        0.010981546546435494,
+        -7.321400307494978e-14,
+        5.319918603741214e-14
+      ],
+      "dvl_altitude_m": 14.99999999995402,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 987.6785883110294,
+          "thrust_n": 4.279061270484603,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 987.6785883110294,
+          "thrust_n": 4.279061270484603,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.1002378463745117,
+      "stamp_ros_s": 1793388858.61681,
+      "sequence": 11,
+      "sources_age_s": {
+        "thruster_state": 0.002684354782104492,
+        "imu": 0.014266252517700195,
+        "pressure": 0.002868175506591797,
+        "dvl": 0.0027561187744140625,
+        "navigation": 0.0027256011962890625
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811959959,
+        0.7071067811770992,
+        4.1698632156129505e-12,
+        -4.169863184816877e-12
+      ],
+      "angular_velocity_rad_s": [
+        -2.541346920612183e-19,
+        1.714016455407858e-11,
+        1.0996029054264284e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.026963239098993865,
+        1.5853311091131733e-14,
+        -9.810000000000016
+      ],
+      "position_estimate_m": [
+        -3.485849982374094e-05,
+        -0.0006547540868352781,
+        -4.995179580158172
+      ],
+      "dvl_velocity_body_m_s": [
+        0.016148541234822896,
+        -3.148939341665631e-13,
+        1.1365284005853773e-13
+      ],
+      "dvl_altitude_m": 14.999999999926395,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1019.2102619511311,
+          "thrust_n": 4.556640886266103,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1019.2102619511311,
+          "thrust_n": 4.556640886266103,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.2022044658660889,
+      "stamp_ros_s": 1793388858.7188435,
+      "sequence": 12,
+      "sources_age_s": {
+        "thruster_state": 0.010958671569824219,
+        "imu": 0.011021852493286133,
+        "pressure": 0.10490155220031738,
+        "dvl": 0.10478949546813965,
+        "navigation": 0.10475897789001465
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811993114,
+        0.7071067811737839,
+        4.560960702812925e-12,
+        -4.560960645069873e-12
+      ],
+      "angular_velocity_rad_s": [
+        -4.565305131486573e-19,
+        1.0848719407332514e-11,
+        1.0425903282022404e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.027950064591793018,
+        4.32223421330694e-14,
+        -9.810000000000024
+      ],
+      "position_estimate_m": [
+        -3.485849982374094e-05,
+        -0.0006547540868352781,
+        -4.995179580158172
+      ],
+      "dvl_velocity_body_m_s": [
+        0.016148541234822896,
+        -3.148939341665631e-13,
+        1.1365284005853773e-13
+      ],
+      "dvl_altitude_m": 14.999999999926395,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1040.275306332789,
+          "thrust_n": 4.7469406980559326,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1040.275306332789,
+          "thrust_n": 4.7469406980559326,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.3047454357147217,
+      "stamp_ros_s": 1793388858.8215206,
+      "sequence": 13,
+      "sources_age_s": {
+        "thruster_state": 0.007342100143432617,
+        "imu": 0.01913762092590332,
+        "pressure": 0.007467031478881836,
+        "dvl": 0.007404327392578125,
+        "navigation": 0.007379770278930664
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067812029049,
+        0.7071067811701903,
+        5.931480378831791e-12,
+        -5.931480280436758e-12
+      ],
+      "angular_velocity_rad_s": [
+        -5.949854960642057e-19,
+        3.66631222701523e-11,
+        7.689622279556203e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.02869684935635691,
+        8.498668914040097e-14,
+        -9.810000000000029
+      ],
+      "position_estimate_m": [
+        0.02248834780297921,
+        0.015065842249741213,
+        -5.025711150316447
+      ],
+      "dvl_velocity_body_m_s": [
+        0.021752112674295856,
+        -6.67144713828195e-13,
+        2.1088434182362524e-13
+      ],
+      "dvl_altitude_m": 14.99999999989392,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1061.3261030177005,
+          "thrust_n": 4.9410007373645435,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1061.3261030177005,
+          "thrust_n": 4.9410007373645435,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.4018218517303467,
+      "stamp_ros_s": 1793388858.9185555,
+      "sequence": 14,
+      "sources_age_s": {
+        "thruster_state": 0.011124610900878906,
+        "imu": 0.011202335357666016,
+        "pressure": 0.10450196266174316,
+        "dvl": 0.10443925857543945,
+        "navigation": 0.10441470146179199
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781205639,
+        0.7071067811674562,
+        6.756471858375918e-12,
+        -6.7564717240259625e-12
+      ],
+      "angular_velocity_rad_s": [
+        -4.857283967363067e-19,
+        2.2910490489692457e-11,
+        8.10753949705835e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.029240626410018542,
+        1.1571939357923988e-13,
+        -9.810000000000043
+      ],
+      "position_estimate_m": [
+        0.02248834780297921,
+        0.015065842249741213,
+        -5.025711150316447
+      ],
+      "dvl_velocity_body_m_s": [
+        0.021752112674295856,
+        -6.67144713828195e-13,
+        2.1088434182362524e-13
+      ],
+      "dvl_altitude_m": 14.99999999989392,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1075.3892945722698,
+          "thrust_n": 5.072810567160533,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1075.3892945722698,
+          "thrust_n": 5.072810567160533,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.5043270587921143,
+      "stamp_ros_s": 1793388859.0212514,
+      "sequence": 15,
+      "sources_age_s": {
+        "thruster_state": 0.010320901870727539,
+        "imu": 0.010385274887084961,
+        "pressure": 0.10178446769714355,
+        "dvl": 0.10169434547424316,
+        "navigation": 0.10166335105895996
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067812079717,
+        0.7071067811651236,
+        7.75898532706046e-12,
+        -7.758985164470223e-12
+      ],
+      "angular_velocity_rad_s": [
+        -4.0871023344310045e-19,
+        2.8818725994114608e-11,
+        9.444083879773664e-12
+      ],
+      "linear_acceleration_m_s2": [
+        0.02961424200819793,
+        1.720186460521151e-13,
+        -9.810000000000056
+      ],
+      "position_estimate_m": [
+        -0.0001781539754105156,
+        0.022929958496671673,
+        -4.998417080497787
+      ],
+      "dvl_velocity_body_m_s": [
+        0.024656453358549657,
+        -8.34582292650012e-13,
+        2.584094178313762e-13
+      ],
+      "dvl_altitude_m": 14.999999999879336,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1088.290471883347,
+          "thrust_n": 5.195255144155825,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1088.290471883347,
+          "thrust_n": 5.195255144155825,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.6016497611999512,
+      "stamp_ros_s": 1793388859.11839,
+      "sequence": 16,
+      "sources_age_s": {
+        "thruster_state": 0.010016441345214844,
+        "imu": 0.010099649429321289,
+        "pressure": 0.09579610824584961,
+        "dvl": 0.09572720527648926,
+        "navigation": 0.0957038402557373
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781207611,
+        0.7071067811654842,
+        9.07390127884409e-12,
+        -9.073901092005428e-12
+      ],
+      "angular_velocity_rad_s": [
+        -2.1169848322262653e-19,
+        4.355949119905019e-11,
+        -6.132502606734408e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.029846308665829536,
+        2.0189986823378755e-13,
+        -9.810000000000072
+      ],
+      "position_estimate_m": [
+        0.001288750318187466,
+        0.01471255333542542,
+        -5.012850100097216
+      ],
+      "dvl_velocity_body_m_s": [
+        0.027603855636965005,
+        -9.6718019313566e-13,
+        3.2739643648203537e-13
+      ],
+      "dvl_altitude_m": 14.999999999861924,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1098.8316730410625,
+          "thrust_n": 5.296385227750083,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1098.8316730410625,
+          "thrust_n": 5.296385227750083,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.704796314239502,
+      "stamp_ros_s": 1793388859.2215323,
+      "sequence": 17,
+      "sources_age_s": {
+        "thruster_state": 0.0084381103515625,
+        "imu": 0.019507408142089844,
+        "pressure": 0.008533239364624023,
+        "dvl": 0.00848388671875,
+        "navigation": 0.008464574813842773
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067812075396,
+        0.7071067811655556,
+        1.0354678833668651e-11,
+        -1.0354678632036262e-11
+      ],
+      "angular_velocity_rad_s": [
+        -1.44490278208869e-19,
+        3.5918303009440257e-11,
+        -1.5542313856661546e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.029961392736915254,
+        1.9380939102999514e-13,
+        -9.810000000000095
+      ],
+      "position_estimate_m": [
+        0.01381636350726828,
+        0.029122687686996183,
+        -4.989511589787823
+      ],
+      "dvl_velocity_body_m_s": [
+        0.03356998024197314,
+        -8.781543917954897e-13,
+        5.388627924510532e-13
+      ],
+      "dvl_altitude_m": 14.99999999981759,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1108.214021627017,
+          "thrust_n": 5.387217487031847,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1108.214021627017,
+          "thrust_n": 5.387217487031847,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.8033654689788818,
+      "stamp_ros_s": 1793388859.3200693,
+      "sequence": 18,
+      "sources_age_s": {
+        "thruster_state": 0.011861324310302734,
+        "imu": 0.011940956115722656,
+        "pressure": 0.1070702075958252,
+        "dvl": 0.10702085494995117,
+        "navigation": 0.10700154304504395
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781207134,
+        0.707106781165961,
+        1.1967050536553372e-11,
+        -1.1967050334570675e-11
+      ],
+      "angular_velocity_rad_s": [
+        6.731831790301339e-20,
+        4.5939547972622444e-11,
+        2.942318327993696e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.029980414963383994,
+        1.8140679102788782e-13,
+        -9.810000000000121
+      ],
+      "position_estimate_m": [
+        0.01381636350726828,
+        0.029122687686996183,
+        -4.989511589787823
+      ],
+      "dvl_velocity_body_m_s": [
+        0.03356998024197314,
+        -8.781543917954897e-13,
+        5.388627924510532e-13
+      ],
+      "dvl_altitude_m": 14.99999999981759,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1114.481991783728,
+          "thrust_n": 5.448329166319318,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1114.481991783728,
+          "thrust_n": 5.448329166319318,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 1.9000377655029297,
+      "stamp_ros_s": 1793388859.4166303,
+      "sequence": 19,
+      "sources_age_s": {
+        "thruster_state": 0.0027985572814941406,
+        "imu": 0.014472484588623047,
+        "pressure": 0.002935171127319336,
+        "dvl": 0.0028693675994873047,
+        "navigation": 0.002839803695678711
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067812040345,
+        0.7071067811690607,
+        1.3242328112344033e-11,
+        -1.3242327928254715e-11
+      ],
+      "angular_velocity_rad_s": [
+        7.01858041522931e-19,
+        2.874367329623246e-11,
+        -1.4312374829717393e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.029920917995175645,
+        2.128609236782899e-13,
+        -9.810000000000153
+      ],
+      "position_estimate_m": [
+        -0.01356735673329104,
+        0.009187748617465533,
+        -4.993990091923981
+      ],
+      "dvl_velocity_body_m_s": [
+        0.03955846014380541,
+        -4.0872870883967427e-13,
+        8.037104421030884e-13
+      ],
+      "dvl_altitude_m": 14.999999999768702,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1120.7457224934963,
+          "thrust_n": 5.5097438301698345,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1120.7457224934963,
+          "thrust_n": 5.5097438301698345,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.0029025077819824,
+      "stamp_ros_s": 1793388859.5195875,
+      "sequence": 20,
+      "sources_age_s": {
+        "thruster_state": 0.012147665023803711,
+        "imu": 0.01227712631225586,
+        "pressure": 0.10589241981506348,
+        "dvl": 0.10582661628723145,
+        "navigation": 0.10579705238342285
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811960289,
+        0.7071067811770663,
+        1.3807429140139204e-11,
+        -1.3807429002588506e-11
+      ],
+      "angular_velocity_rad_s": [
+        1.019968999061357e-18,
+        1.2951463586063937e-12,
+        -4.5285212829857077e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.029797584258413983,
+        2.0020570974081372e-13,
+        -9.81000000000018
+      ],
+      "position_estimate_m": [
+        -0.01356735673329104,
+        0.009187748617465533,
+        -4.993990091923981
+      ],
+      "dvl_velocity_body_m_s": [
+        0.03955846014380541,
+        -4.0872870883967427e-13,
+        8.037104421030884e-13
+      ],
+      "dvl_altitude_m": 14.999999999768702,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1124.9302693368397,
+          "thrust_n": 5.550964282881469,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1124.9302693368397,
+          "thrust_n": 5.550964282881469,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.103731393814087,
+      "stamp_ros_s": 1793388859.6204321,
+      "sequence": 21,
+      "sources_age_s": {
+        "thruster_state": 0.010149478912353516,
+        "imu": 0.01025533676147461,
+        "pressure": 0.10046029090881348,
+        "dvl": 0.10039758682250977,
+        "navigation": 0.10036683082580566
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811779964,
+        0.7071067811950987,
+        1.3507559764776823e-11,
+        -1.3507559722498339e-11
+      ],
+      "angular_velocity_rad_s": [
+        1.5633823626364244e-18,
+        -3.040265810590167e-12,
+        -5.207279694374092e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.029622643084173342,
+        -6.15176366059023e-14,
+        -9.810000000000189
+      ],
+      "position_estimate_m": [
+        0.016540225665666694,
+        0.01930796124432,
+        -4.989479946804975
+      ],
+      "dvl_velocity_body_m_s": [
+        0.04254085099728072,
+        6.557945873821067e-13,
+        8.420855246976129e-13
+      ],
+      "dvl_altitude_m": 14.999999999758787,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1128.7690551901787,
+          "thrust_n": 5.588913872816574,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1128.7690551901787,
+          "thrust_n": 5.588913872816574,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.203181028366089,
+      "stamp_ros_s": 1793388859.719783,
+      "sequence": 22,
+      "sources_age_s": {
+        "thruster_state": 0.013332128524780273,
+        "imu": 0.013400554656982422,
+        "pressure": 0.0005731582641601562,
+        "dvl": 0.09746432304382324,
+        "navigation": 0.0974128246307373
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811610664,
+        0.7071067812120287,
+        1.2851592735584954e-11,
+        -1.285159275803587e-11
+      ],
+      "angular_velocity_rad_s": [
+        4.7135528139380685e-19,
+        -2.71367162792722e-11,
+        -5.343873070543014e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.029406233645325516,
+        -3.7550423600630244e-13,
+        -9.81000000000019
+      ],
+      "position_estimate_m": [
+        0.0020736713497223587,
+        0.04506528422669041,
+        -5.017891114945627
+      ],
+      "dvl_velocity_body_m_s": [
+        0.04550748345886807,
+        2.9204462041704887e-12,
+        7.836075741850146e-13
+      ],
+      "dvl_altitude_m": 14.999999999765238,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1131.905622722407,
+          "thrust_n": 5.620017421357383,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1131.905622722407,
+          "thrust_n": 5.620017421357383,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.300325393676758,
+      "stamp_ros_s": 1793388859.8169484,
+      "sequence": 23,
+      "sources_age_s": {
+        "thruster_state": 0.00455474853515625,
+        "imu": 0.005155086517333984,
+        "pressure": 0.004712820053100586,
+        "dvl": 0.0046656131744384766,
+        "navigation": 0.004645109176635742
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781142029,
+        0.7071067812310663,
+        1.1076574237756155e-11,
+        -1.1076574321811215e-11
+      ],
+      "angular_velocity_rad_s": [
+        1.722536674476718e-18,
+        -3.615943913975012e-11,
+        -5.432482532342223e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.029156711867025373,
+        -7.468603722224246e-13,
+        -9.810000000000171
+      ],
+      "position_estimate_m": [
+        -0.00024184369511670857,
+        0.05662575933491702,
+        -5.002337809870563
+      ],
+      "dvl_velocity_body_m_s": [
+        0.05137642806608018,
+        7.778559769510365e-12,
+        3.942029394249086e-13
+      ],
+      "dvl_altitude_m": 14.999999999810068,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1134.697370029991,
+          "thrust_n": 5.64777418268871,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1134.697370029991,
+          "thrust_n": 5.64777418268871,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.400028944015503,
+      "stamp_ros_s": 1793388859.9167373,
+      "sequence": 24,
+      "sources_age_s": {
+        "thruster_state": 0.011697530746459961,
+        "imu": 0.011767387390136719,
+        "pressure": 0.10450172424316406,
+        "dvl": 0.10445451736450195,
+        "navigation": 0.10443401336669922
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811240106,
+        0.7071067812490845,
+        9.24533949793145e-12,
+        -9.245339656987293e-12
+      ],
+      "angular_velocity_rad_s": [
+        1.1841592161412353e-18,
+        -5.5853080947088605e-11,
+        -4.2839122939691555e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02888105023157491,
+        -1.1841248602540647e-12,
+        -9.810000000000146
+      ],
+      "position_estimate_m": [
+        -0.00024184369511670857,
+        0.05662575933491702,
+        -5.002337809870563
+      ],
+      "dvl_velocity_body_m_s": [
+        0.05137642806608018,
+        7.778559769510365e-12,
+        3.942029394249086e-13
+      ],
+      "dvl_altitude_m": 14.999999999810068,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1136.5624242484207,
+          "thrust_n": 5.666355457307766,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1136.5624242484207,
+          "thrust_n": 5.666355457307766,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.504199504852295,
+      "stamp_ros_s": 1793388860.0211036,
+      "sequence": 25,
+      "sources_age_s": {
+        "thruster_state": 0.01137542724609375,
+        "imu": 0.011454105377197266,
+        "pressure": 0.10264706611633301,
+        "dvl": 0.10253310203552246,
+        "navigation": 0.10250639915466309
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067811124571,
+        0.7071067812606382,
+        6.179179418558701e-12,
+        -6.179179661895757e-12
+      ],
+      "angular_velocity_rad_s": [
+        9.708711195579626e-19,
+        -9.929891936267991e-11,
+        -3.472431101486668e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02858476903856895,
+        -1.5042918823901713e-12,
+        -9.810000000000104
+      ],
+      "position_estimate_m": [
+        0.009488017858123409,
+        0.02908739856254454,
+        -4.990620500788074
+      ],
+      "dvl_velocity_body_m_s": [
+        0.05427230609672184,
+        1.0269188531149443e-11,
+        9.095299408618656e-14
+      ],
+      "dvl_altitude_m": 14.999999999843459,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1138.273372653935,
+          "thrust_n": 5.683428235354771,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1138.273372653935,
+          "thrust_n": 5.683428235354771,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.6010384559631348,
+      "stamp_ros_s": 1793388860.117675,
+      "sequence": 26,
+      "sources_age_s": {
+        "thruster_state": 0.012485027313232422,
+        "imu": 0.012562274932861328,
+        "pressure": 0.0009260177612304688,
+        "dvl": 0.0964057445526123,
+        "navigation": 0.09636855125427246
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810996731,
+        0.7071067812734222,
+        3.2091891066879756e-12,
+        -3.2091893651583267e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.1191123174392181e-18,
+        -5.924547215691717e-11,
+        -4.3571078353988365e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.028272693534815225,
+        -1.780273482552872e-12,
+        -9.810000000000024
+      ],
+      "position_estimate_m": [
+        0.007143951893133254,
+        0.07574431926463376,
+        -4.994195923017689
+      ],
+      "dvl_velocity_body_m_s": [
+        0.05713925757129717,
+        1.18988708391684e-11,
+        -4.192639805612581e-13
+      ],
+      "dvl_altitude_m": 14.999999999897865,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1139.6713420700687,
+          "thrust_n": 5.697397002478835,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1139.6713420700687,
+          "thrust_n": 5.697397002478835,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.7038869857788086,
+      "stamp_ros_s": 1793388860.2206779,
+      "sequence": 27,
+      "sources_age_s": {
+        "thruster_state": 0.010838985443115234,
+        "imu": 0.010887861251831055,
+        "pressure": 0.10392880439758301,
+        "dvl": 0.10387110710144043,
+        "navigation": 0.10384321212768555
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810830487,
+        0.7071067812900464,
+        1.5748193841558804e-12,
+        -1.5748195818857318e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.2464261788580355e-18,
+        -2.7555654330238643e-12,
+        -3.541066065898641e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.027948496269658576,
+        -2.2241647191680176e-12,
+        -9.809999999999953
+      ],
+      "position_estimate_m": [
+        0.018588988276866877,
+        0.0630613368392058,
+        -5.015323997977622
+      ],
+      "dvl_velocity_body_m_s": [
+        0.05997554362907618,
+        1.3926712480845886e-11,
+        -9.080373460084763e-13
+      ],
+      "dvl_altitude_m": 14.999999999948125,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1140.813584864852,
+          "thrust_n": 5.708823229816331,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1140.813584864852,
+          "thrust_n": 5.708823229816331,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.801199436187744,
+      "stamp_ros_s": 1793388860.3183174,
+      "sequence": 28,
+      "sources_age_s": {
+        "thruster_state": 0.014263391494750977,
+        "imu": 0.01430821418762207,
+        "pressure": 0.0021517276763916016,
+        "dvl": 0.09720945358276367,
+        "navigation": 0.09719347953796387
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781071016,
+        0.707106781302079,
+        2.438278536049148e-12,
+        -2.438278691328811e-12
+      ],
+      "angular_velocity_rad_s": [
+        1.1674241159369354e-18,
+        1.1774525289318339e-11,
+        -3.3059827501444045e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.027615330925787437,
+        -2.583376665485145e-12,
+        -9.80999999999997
+      ],
+      "position_estimate_m": [
+        0.003307323817300757,
+        0.06044994310800632,
+        -4.99836185118017
+      ],
+      "dvl_velocity_body_m_s": [
+        0.06277983014076308,
+        1.6534150085608093e-11,
+        -1.1337847049018349e-12
+      ],
+      "dvl_altitude_m": 14.99999999997232,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1141.7468803913325,
+          "thrust_n": 5.718167786489428,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1141.7468803913325,
+          "thrust_n": 5.718167786489428,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 2.902686834335327,
+      "stamp_ros_s": 1793388860.4192777,
+      "sequence": 29,
+      "sources_age_s": {
+        "thruster_state": 0.007302761077880859,
+        "imu": 0.007761716842651367,
+        "pressure": 0.007399082183837891,
+        "dvl": 0.007361888885498047,
+        "navigation": 0.0073435306549072266
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810624199,
+        0.7071067813106753,
+        2.144118470068927e-12,
+        -2.1441187270833182e-12
+      ],
+      "angular_velocity_rad_s": [
+        1.193237563751699e-18,
+        9.279248119538075e-13,
+        -5.543996956739188e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.02727569584071571,
+        -2.9650663191226494e-12,
+        -9.80999999999997
+      ],
+      "position_estimate_m": [
+        -0.0022473463657338762,
+        0.08089525795785525,
+        -5.003158895706812
+      ],
+      "dvl_velocity_body_m_s": [
+        0.06828867367723555,
+        1.9620788529411197e-11,
+        -1.035349714622049e-12
+      ],
+      "dvl_altitude_m": 14.999999999964084,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1142.5775735763063,
+          "thrust_n": 5.726491472011997,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1142.5775735763063,
+          "thrust_n": 5.726491472011997,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.000889301300049,
+      "stamp_ros_s": 1793388860.5175047,
+      "sequence": 30,
+      "sources_age_s": {
+        "thruster_state": 0.010798931121826172,
+        "imu": 0.010846376419067383,
+        "pressure": 0.10562610626220703,
+        "dvl": 0.10558891296386719,
+        "navigation": 0.10557055473327637
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810554765,
+        0.7071067813176186,
+        7.208123332983106e-13,
+        -7.208126700400971e-13
+      ],
+      "angular_velocity_rad_s": [
+        9.714451027358785e-19,
+        -6.823062709650403e-11,
+        -2.4789842963265325e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02693173345617268,
+        -3.1015798643630023e-12,
+        -9.809999999999969
+      ],
+      "position_estimate_m": [
+        -0.0022473463657338762,
+        0.08089525795785525,
+        -5.003158895706812
+      ],
+      "dvl_velocity_body_m_s": [
+        0.06828867367723555,
+        1.9620788529411197e-11,
+        -1.035349714622049e-12
+      ],
+      "dvl_altitude_m": 14.999999999964084,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1143.1325263202912,
+          "thrust_n": 5.732055564978729,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1143.1325263202912,
+          "thrust_n": 5.732055564978729,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.1011552810668945,
+      "stamp_ros_s": 1793388860.6178207,
+      "sequence": 31,
+      "sources_age_s": {
+        "thruster_state": 0.010013818740844727,
+        "imu": 0.010069847106933594,
+        "pressure": 0.09943866729736328,
+        "dvl": 0.09938693046569824,
+        "navigation": 0.0993661880493164
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810460459,
+        0.7071067813270492,
+        -4.861747432570485e-13,
+        4.861743519719622e-13
+      ],
+      "angular_velocity_rad_s": [
+        6.229235279610576e-19,
+        -2.3688454306690276e-11,
+        -4.806941639200276e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.026585125738990634,
+        -3.315951961364762e-12,
+        -9.809999999999913
+      ],
+      "position_estimate_m": [
+        -0.014580784492514359,
+        0.09378910581440833,
+        -4.992452265654201
+      ],
+      "dvl_velocity_body_m_s": [
+        0.07099199749936295,
+        2.075402511964912e-11,
+        -1.3484678757019334e-12
+      ],
+      "dvl_altitude_m": 14.999999999991784,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1143.6416243953363,
+          "thrust_n": 5.737162283924214,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1143.6416243953363,
+          "thrust_n": 5.737162283924214,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.2037315368652344,
+      "stamp_ros_s": 1793388860.720409,
+      "sequence": 32,
+      "sources_age_s": {
+        "thruster_state": 0.007570028305053711,
+        "imu": 0.008417606353759766,
+        "pressure": 0.007741689682006836,
+        "dvl": 0.007664680480957031,
+        "navigation": 0.007618904113769531
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810302789,
+        0.7071067813428162,
+        -1.3682689861203358e-13,
+        1.3682645193096838e-13
+      ],
+      "angular_velocity_rad_s": [
+        7.576320898644432e-19,
+        8.338861542494826e-12,
+        -5.461859911375109e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.0262372178748101,
+        -3.756414972382973e-12,
+        -9.809999999999903
+      ],
+      "position_estimate_m": [
+        -0.012665820474563048,
+        0.10861110786961306,
+        -5.017285318001585
+      ],
+      "dvl_velocity_body_m_s": [
+        0.07629480289650883,
+        2.5569836825773353e-11,
+        -1.4507958136200533e-12
+      ],
+      "dvl_altitude_m": 15.000000000000295,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.0947545019574,
+          "thrust_n": 5.741709505572463,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.0947545019574,
+          "thrust_n": 5.741709505572463,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.302959442138672,
+      "stamp_ros_s": 1793388860.8196795,
+      "sequence": 33,
+      "sources_age_s": {
+        "thruster_state": 0.011520624160766602,
+        "imu": 0.01159977912902832,
+        "pressure": 0.10701227188110352,
+        "dvl": 0.10693526268005371,
+        "navigation": 0.10688948631286621
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810163072,
+        0.7071067813567878,
+        7.600183055061501e-13,
+        -7.600187867022999e-13
+      ],
+      "angular_velocity_rad_s": [
+        6.904730924761058e-19,
+        3.714240396070627e-11,
+        -2.5517296043657787e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.025889129864408725,
+        -4.362292640491724e-12,
+        -9.80999999999992
+      ],
+      "position_estimate_m": [
+        -0.012665820474563048,
+        0.10861110786961306,
+        -5.017285318001585
+      ],
+      "dvl_velocity_body_m_s": [
+        0.07629480289650883,
+        2.5569836825773353e-11,
+        -1.4507958136200533e-12
+      ],
+      "dvl_altitude_m": 15.000000000000295,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.3974725217993,
+          "thrust_n": 5.7447483253400575,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.3974725217993,
+          "thrust_n": 5.7447483253400575,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.4029054641723633,
+      "stamp_ros_s": 1793388860.9195807,
+      "sequence": 34,
+      "sources_age_s": {
+        "thruster_state": 0.010910272598266602,
+        "imu": 0.01098942756652832,
+        "pressure": 0.09827733039855957,
+        "dvl": 0.09819746017456055,
+        "navigation": 0.09817194938659668
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810128823,
+        0.707106781360213,
+        2.780391655587341e-12,
+        -2.780392203420912e-12
+      ],
+      "angular_velocity_rad_s": [
+        6.687497188533744e-19,
+        6.025001205660956e-11,
+        -5.344592925114953e-11
+      ],
+      "linear_acceleration_m_s2": [
+        0.025541700383652773,
+        -4.645349407375947e-12,
+        -9.80999999999997
+      ],
+      "position_estimate_m": [
+        -0.029642102866598564,
+        0.12121327779473202,
+        -4.995873753815581
+      ],
+      "dvl_velocity_body_m_s": [
+        0.07889405364514225,
+        2.7989380213945906e-11,
+        -1.2197923577369613e-12
+      ],
+      "dvl_altitude_m": 14.999999999984043,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.675177538764,
+          "thrust_n": 5.74753676036647,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.675177538764,
+          "thrust_n": 5.74753676036647,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.5037732124328613,
+      "stamp_ros_s": 1793388861.0203846,
+      "sequence": 35,
+      "sources_age_s": {
+        "thruster_state": 0.007109165191650391,
+        "imu": 0.017758607864379883,
+        "pressure": 0.007207393646240234,
+        "dvl": 0.007171154022216797,
+        "navigation": 0.007150411605834961
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810187706,
+        0.7071067813543245,
+        3.926876224008298e-12,
+        -3.926876835830861e-12
+      ],
+      "angular_velocity_rad_s": [
+        1.0024766473724944e-18,
+        -3.9959782047443927e-11,
+        3.027042316635719e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02519565649044805,
+        -4.6848323391247686e-12,
+        -9.81000000000006
+      ],
+      "position_estimate_m": [
+        -0.011745192167934378,
+        0.12091441974786432,
+        -4.985402122377549
+      ],
+      "dvl_velocity_body_m_s": [
+        0.0839884173688022,
+        2.5955844586200684e-11,
+        -5.535983123476776e-13
+      ],
+      "dvl_altitude_m": 14.999999999934973,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.922352906566,
+          "thrust_n": 5.75001921639332,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1144.922352906566,
+          "thrust_n": 5.75001921639332,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.6043314933776855,
+      "stamp_ros_s": 1793388861.1210182,
+      "sequence": 36,
+      "sources_age_s": {
+        "thruster_state": 0.00707554817199707,
+        "imu": 0.01886296272277832,
+        "pressure": 0.00719451904296875,
+        "dvl": 0.0071370601654052734,
+        "navigation": 0.0071125030517578125
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106781042668,
+        0.707106781330427,
+        4.179276670341435e-12,
+        -4.1792773219066095e-12
+      ],
+      "angular_velocity_rad_s": [
+        -8.5699057745808575e-19,
+        1.5535243065327467e-11,
+        6.465233883475977e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02485162684859227,
+        -4.141071192893226e-12,
+        -9.81000000000004
+      ],
+      "position_estimate_m": [
+        0.007660213147332228,
+        0.1430575097859921,
+        -4.999111932173974
+      ],
+      "dvl_velocity_body_m_s": [
+        0.08648382939677332,
+        1.955849878355598e-11,
+        -4.783839828713022e-13
+      ],
+      "dvl_altitude_m": 14.999999999929397,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.1040430280254,
+          "thrust_n": 5.7518443263349734,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.1040430280254,
+          "thrust_n": 5.7518443263349734,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.702150821685791,
+      "stamp_ros_s": 1793388861.218828,
+      "sequence": 37,
+      "sources_age_s": {
+        "thruster_state": 0.012100696563720703,
+        "imu": 0.012166261672973633,
+        "pressure": 0.0007770061492919922,
+        "dvl": 0.10494685173034668,
+        "navigation": 0.10492229461669922
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810668671,
+        0.7071067813062281,
+        3.654238857917151e-12,
+        -3.654239422906471e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.4997750974897622e-18,
+        -5.105922329546289e-11,
+        6.268770293144329e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.0245100090222867,
+        -3.3179678722564037e-12,
+        -9.810000000000054
+      ],
+      "position_estimate_m": [
+        0.007660213147332228,
+        0.1430575097859921,
+        -4.999111932173974
+      ],
+      "dvl_velocity_body_m_s": [
+        0.08648382939677332,
+        1.955849878355598e-11,
+        -4.783839828713022e-13
+      ],
+      "dvl_altitude_m": 14.999999999929397,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.2389645717521,
+          "thrust_n": 5.753199824884308,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.2389645717521,
+          "thrust_n": 5.753199824884308,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.8007164001464844,
+      "stamp_ros_s": 1793388861.3173459,
+      "sequence": 38,
+      "sources_age_s": {
+        "thruster_state": 0.009630680084228516,
+        "imu": 0.009673118591308594,
+        "pressure": 0.09929490089416504,
+        "dvl": 0.09922075271606445,
+        "navigation": 0.09919357299804688
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810845202,
+        0.707106781288575,
+        3.3792492086816307e-13,
+        -3.3792545927997334e-13
+      ],
+      "angular_velocity_rad_s": [
+        2.274794895599676e-18,
+        -1.2462577546164305e-10,
+        3.577089790765788e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.024171306975697394,
+        -2.5454583737913827e-12,
+        -9.809999999999995
+      ],
+      "position_estimate_m": [
+        0.019264582851530383,
+        0.14633977323440517,
+        -4.991939623681112
+      ],
+      "dvl_velocity_body_m_s": [
+        0.08894501883369765,
+        1.3198549435620795e-11,
+        -6.605021904068921e-13
+      ],
+      "dvl_altitude_m": 14.999999999941686,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.3627378099927,
+          "thrust_n": 5.754443461670619,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.3627378099927,
+          "thrust_n": 5.754443461670619,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 3.9020330905914307,
+      "stamp_ros_s": 1793388861.4186919,
+      "sequence": 39,
+      "sources_age_s": {
+        "thruster_state": 0.011872053146362305,
+        "imu": 0.011917352676391602,
+        "pressure": 0.0007555484771728516,
+        "dvl": 0.09970474243164062,
+        "navigation": 0.09968757629394531
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810990491,
+        0.7071067812740461,
+        -3.829957017366538e-12,
+        3.8299564045430895e-12
+      ],
+      "angular_velocity_rad_s": [
+        4.765333607857227e-19,
+        -1.073796196355158e-10,
+        2.1017335347246393e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.023835613171858797,
+        -1.9880951915121976e-12,
+        -9.809999999999835
+      ],
+      "position_estimate_m": [
+        -0.010227239361575477,
+        0.18186297783975483,
+        -5.005648367529848
+      ],
+      "dvl_velocity_body_m_s": [
+        0.09137225598992461,
+        8.635845674657948e-12,
+        -1.5743774658124383e-12
+      ],
+      "dvl_altitude_m": 15.000000000000412,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.4638695571794,
+          "thrust_n": 5.755459703241241,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.4638695571794,
+          "thrust_n": 5.755459703241241,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.0009660720825195,
+      "stamp_ros_s": 1793388861.517608,
+      "sequence": 40,
+      "sources_age_s": {
+        "thruster_state": 0.010839462280273438,
+        "imu": 0.010883808135986328,
+        "pressure": 0.09967160224914551,
+        "dvl": 0.09961533546447754,
+        "navigation": 0.09959149360656738
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810996298,
+        0.7071067812734654,
+        -7.405061292488144e-12,
+        7.405060627024379e-12
+      ],
+      "angular_velocity_rad_s": [
+        9.939411644601255e-19,
+        -1.3478123574689534e-10,
+        -2.1201440374957472e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.023503188224431915,
+        -1.7004230171288095e-12,
+        -9.80999999999971
+      ],
+      "position_estimate_m": [
+        -0.00902964099334528,
+        0.18479284622703196,
+        -5.006322846031425
+      ],
+      "dvl_velocity_body_m_s": [
+        0.09376583683332602,
+        4.834658597726347e-12,
+        -2.6266579561087907e-12
+      ],
+      "dvl_altitude_m": 14.999999999929758,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.546501557718,
+          "thrust_n": 5.756290113201662,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.546501557718,
+          "thrust_n": 5.756290113201662,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.103921413421631,
+      "stamp_ros_s": 1793388861.6205616,
+      "sequence": 41,
+      "sources_age_s": {
+        "thruster_state": 0.011648893356323242,
+        "imu": 0.011733531951904297,
+        "pressure": 0.0006186962127685547,
+        "dvl": 0.10283255577087402,
+        "navigation": 0.1028130054473877
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810830372,
+        0.707106781290058,
+        -1.1032452040846334e-11,
+        1.1032451347074824e-11
+      ],
+      "angular_velocity_rad_s": [
+        -5.420860163753716e-19,
+        -1.128743201307459e-10,
+        -7.561431203970322e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.023174349028762493,
+        -2.0310733787674394e-12,
+        -9.809999999999548
+      ],
+      "position_estimate_m": [
+        -0.011386885719824233,
+        0.17426492907729174,
+        -5.012190540700639
+      ],
+      "dvl_velocity_body_m_s": [
+        0.09612608393327975,
+        4.87080290608505e-12,
+        -3.5729284366136458e-12
+      ],
+      "dvl_altitude_m": 14.99999999986737,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.6140179183378,
+          "thrust_n": 5.756968663066816,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.6140179183378,
+          "thrust_n": 5.756968663066816,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.203014850616455,
+      "stamp_ros_s": 1793388861.7196987,
+      "sequence": 42,
+      "sources_age_s": {
+        "thruster_state": 0.011059999465942383,
+        "imu": 0.011108636856079102,
+        "pressure": 0.09975576400756836,
+        "dvl": 0.09970498085021973,
+        "navigation": 0.0996711254119873
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810547182,
+        0.7071067813183769,
+        -1.2126626709263845e-11,
+        1.2126626114329756e-11
+      ],
+      "angular_velocity_rad_s": [
+        -2.1609945501060564e-18,
+        4.238757737281492e-11,
+        -8.303328708097352e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02284914956338305,
+        -3.065235447448198e-12,
+        -9.809999999999421
+      ],
+      "position_estimate_m": [
+        -0.006481468557440001,
+        0.18691687065644552,
+        -5.002140867680418
+      ],
+      "dvl_velocity_body_m_s": [
+        0.09845334749334746,
+        9.805477845546435e-12,
+        -4.532812131872808e-12
+      ],
+      "dvl_altitude_m": 14.999999999803986,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.66918370062,
+          "thrust_n": 5.757523117396891,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.66918370062,
+          "thrust_n": 5.757523117396891,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.302546739578247,
+      "stamp_ros_s": 1793388861.819177,
+      "sequence": 43,
+      "sources_age_s": {
+        "thruster_state": 0.006756782531738281,
+        "imu": 0.0072956085205078125,
+        "pressure": 0.006930828094482422,
+        "dvl": 0.006880283355712891,
+        "navigation": 0.0068624019622802734
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067810215519,
+        0.7071067813515433,
+        -9.69236788886187e-12,
+        9.69236742086946e-12
+      ],
+      "angular_velocity_rad_s": [
+        -1.425619781892305e-18,
+        9.595930404493393e-11,
+        -1.0712915884685326e-09
+      ],
+      "linear_acceleration_m_s2": [
+        0.02252778789694272,
+        -4.293253789456326e-12,
+        -9.80999999999948
+      ],
+      "position_estimate_m": [
+        -0.003977163861776042,
+        0.2046974876309843,
+        -5.004765299766847
+      ],
+      "dvl_velocity_body_m_s": [
+        0.10301036088223199,
+        2.6993379533383644e-11,
+        -3.814209949276104e-12
+      ],
+      "dvl_altitude_m": 14.999999999840966,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.718284803202,
+          "thrust_n": 5.758016639951613,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.718284803202,
+          "thrust_n": 5.758016639951613,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.402588844299316,
+      "stamp_ros_s": 1793388861.9194484,
+      "sequence": 44,
+      "sources_age_s": {
+        "thruster_state": 0.014702558517456055,
+        "imu": 0.014751434326171875,
+        "pressure": 0.0013079643249511719,
+        "dvl": 0.10715174674987793,
+        "navigation": 0.10713386535644531
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067809849089,
+        0.7071067813881863,
+        -6.19619547132467e-12,
+        6.196195189887504e-12
+      ],
+      "angular_velocity_rad_s": [
+        -3.7092706798133135e-18,
+        2.078508799180028e-10,
+        -9.080317838141853e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.022210123480384484,
+        -5.847011499525404e-12,
+        -9.809999999999583
+      ],
+      "position_estimate_m": [
+        -0.003977163861776042,
+        0.2046974876309843,
+        -5.004765299766847
+      ],
+      "dvl_velocity_body_m_s": [
+        0.10301036088223199,
+        2.6993379533383644e-11,
+        -3.814209949276104e-12
+      ],
+      "dvl_altitude_m": 14.999999999840966,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.7510872772125,
+          "thrust_n": 5.758346354328195,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.7510872772125,
+          "thrust_n": 5.758346354328195,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.504194974899292,
+      "stamp_ros_s": 1793388862.0208862,
+      "sequence": 45,
+      "sources_age_s": {
+        "thruster_state": 0.011077880859375,
+        "imu": 0.011146306991577148,
+        "pressure": 0.10274577140808105,
+        "dvl": 0.10266876220703125,
+        "navigation": 0.10263395309448242
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067809563545,
+        0.7071067814167407,
+        5.600715151861922e-13,
+        -5.600716101664216e-13
+      ],
+      "angular_velocity_rad_s": [
+        -3.2657346576676662e-18,
+        1.8392667432746055e-10,
+        -8.650224926696211e-10
+      ],
+      "linear_acceleration_m_s2": [
+        0.02189623418945563,
+        -7.144749623194791e-12,
+        -9.809999999999842
+      ],
+      "position_estimate_m": [
+        0.012968863697405634,
+        0.21796564246066003,
+        -5.00181940490308
+      ],
+      "dvl_velocity_body_m_s": [
+        0.10524086329269038,
+        3.696245700533687e-11,
+        -2.6368666637045183e-12
+      ],
+      "dvl_altitude_m": 14.999999999907326,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.7811793464143,
+          "thrust_n": 5.758648833347295,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.7811793464143,
+          "thrust_n": 5.758648833347295,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.600335359573364,
+      "stamp_ros_s": 1793388862.1169574,
+      "sequence": 46,
+      "sources_age_s": {
+        "thruster_state": 0.004360198974609375,
+        "imu": 0.0049664974212646484,
+        "pressure": 0.004487752914428711,
+        "dvl": 0.004424571990966797,
+        "navigation": 0.004403829574584961
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067809162794,
+        0.7071067814568157,
+        4.487936917581219e-12,
+        -4.487937040869693e-12
+      ],
+      "angular_velocity_rad_s": [
+        2.3729865987061195e-18,
+        1.249153847520492e-10,
+        -1.1545743667296518e-09
+      ],
+      "linear_acceleration_m_s2": [
+        0.021586288548574566,
+        -8.687180736079624e-12,
+        -9.810000000000047
+      ],
+      "position_estimate_m": [
+        -0.001109108009838363,
+        0.240890576248504,
+        -5.001065422975686
+      ],
+      "dvl_velocity_body_m_s": [
+        0.10960776636270217,
+        5.6661298642847724e-11,
+        5.631740631363972e-13
+      ],
+      "dvl_altitude_m": 14.999999999917186,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.8079632279373,
+          "thrust_n": 5.758918065856291,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.8079632279373,
+          "thrust_n": 5.758918065856291,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.704928398132324,
+      "stamp_ros_s": 1793388862.2215493,
+      "sequence": 47,
+      "sources_age_s": {
+        "thruster_state": 0.007465839385986328,
+        "imu": 0.018313884735107422,
+        "pressure": 0.00757288932800293,
+        "dvl": 0.007526397705078125,
+        "navigation": 0.0075037479400634766
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.707106780873655,
+        0.7071067814994402,
+        9.003673102389037e-12,
+        -9.003673371952568e-12
+      ],
+      "angular_velocity_rad_s": [
+        8.228032410964892e-19,
+        1.2207119526534625e-10,
+        -1.269897382276706e-09
+      ],
+      "linear_acceleration_m_s2": [
+        0.02128025501784423,
+        -1.0465564285043835e-11,
+        -9.810000000000246
+      ],
+      "position_estimate_m": [
+        0.015195196377903945,
+        0.2573789982537491,
+        -4.999347038247189
+      ],
+      "dvl_velocity_body_m_s": [
+        0.11174494178770007,
+        6.910391884202772e-11,
+        1.9463786672776874e-12
+      ],
+      "dvl_altitude_m": 14.99999999983824,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.827651139117,
+          "thrust_n": 5.759115973437839,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.827651139117,
+          "thrust_n": 5.759115973437839,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.8003740310668945,
+      "stamp_ros_s": 1793388862.3169963,
+      "sequence": 48,
+      "sources_age_s": {
+        "thruster_state": 0.012143850326538086,
+        "imu": 0.012200593948364258,
+        "pressure": 0.0011107921600341797,
+        "dvl": 0.0010535717010498047,
+        "navigation": 0.1029508113861084
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067808329446,
+        0.7071067815401505,
+        1.474369585800308e-11,
+        -1.4743696155198357e-11
+      ],
+      "angular_velocity_rad_s": [
+        9.102841564092127e-19,
+        1.3814437290089579e-10,
+        -1.0521316373321128e-09
+      ],
+      "linear_acceleration_m_s2": [
+        0.020978153488721608,
+        -1.2484416315045818e-11,
+        -9.810000000000489
+      ],
+      "position_estimate_m": [
+        0.015195196377903945,
+        0.2573789982537491,
+        -4.999347038247189
+      ],
+      "dvl_velocity_body_m_s": [
+        0.11385178842467295,
+        8.083876973774375e-11,
+        3.746160170718617e-12
+      ],
+      "dvl_altitude_m": 14.9999999997395,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.842271215034,
+          "thrust_n": 5.7592629401301245,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.842271215034,
+          "thrust_n": 5.7592629401301245,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    },
+    {
+      "stamp_s": 4.9022815227508545,
+      "stamp_ros_s": 1793388862.4189608,
+      "sequence": 49,
+      "sources_age_s": {
+        "thruster_state": 0.012408256530761719,
+        "imu": 0.012458562850952148,
+        "pressure": 0.0007596015930175781,
+        "dvl": 0.10301804542541504,
+        "navigation": 0.1029973030090332
+      },
+      "pressure_pa": 50570.55,
+      "depth_m": 5.0,
+      "orientation_xyzw": [
+        0.7071067807922159,
+        0.7071067815808793,
+        2.2866297700083273e-11,
+        -2.2866297850952522e-11
+      ],
+      "angular_velocity_rad_s": [
+        -4.4815093662490846e-18,
+        3.1770143016023927e-10,
+        -1.1800625900785724e-09
+      ],
+      "linear_acceleration_m_s2": [
+        0.020679894283572746,
+        -1.4300990929337371e-11,
+        -9.810000000000738
+      ],
+      "position_estimate_m": [
+        -0.006304006270517374,
+        0.257458586795198,
+        -5.007935685824672
+      ],
+      "dvl_velocity_body_m_s": [
+        0.11385178842467295,
+        8.083876973774375e-11,
+        3.746160170718617e-12
+      ],
+      "dvl_altitude_m": 14.9999999997395,
+      "dvl_valid": true,
+      "thrusters": [
+        {
+          "id": "horizontal_left",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.8556832624329,
+          "thrust_n": 5.759397764898841,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "horizontal_right",
+          "command": 0.3,
+          "command_sent": 0.3,
+          "applied_command": 0.3,
+          "setpoint_rad_s": 120.0,
+          "rpm": 1145.8556832624329,
+          "thrust_n": 5.759397764898841,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_front",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        },
+        {
+          "id": "vertical_rear",
+          "command": 0.0,
+          "command_sent": 0.0,
+          "applied_command": 0.0,
+          "setpoint_rad_s": 0.0,
+          "rpm": 0.0,
+          "thrust_n": 0.0,
+          "torque_nm": 0.0
+        }
+      ],
+      "expected_motion": null
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Форматы сообщений
 
+Интерфейс второго агента версии 1.0, проверка ответа, статусы ошибок и обратная связь описаны в [diagnostic-integration.md](diagnostic-integration.md). Старый ответ `stub` версии 0.1 сохраняется только для начальной демонстрации.
+
 Совместный запуск Stonefish и ArduSub описан в [ardusub-integration.md](ardusub-integration.md). Пятисекундные окна JSON версии 1.0 публикуются в `/auv_01/telemetry_window`, сводки первого агента в `/auv_01/monitoring_summary`. Топик `/auv_01/autopilot/telemetry` содержит исходные и преобразованные поля MAVLink с возрастом сообщений.
 
 ## Начальная демонстрация на синтетических данных

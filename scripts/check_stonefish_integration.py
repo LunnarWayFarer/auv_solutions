@@ -48,9 +48,9 @@ def command(elapsed):
     return [0.0]*4
 
 
-def window(rows, run_id, index):
+def window(rows, run_id, index, sensor_series=None):
     start = index*5.0
-    return {'schema_version': '1.0', 'run_id': run_id, 'vehicle_id': 'auv_01',
+    value = {'schema_version': '1.0', 'run_id': run_id, 'vehicle_id': 'auv_01',
             'window_id': f'w{index:04}', 'frame_id': 'map_enu', 'body_frame_id': 'body_frd',
             'window': {'start_s': start, 'end_s': start+5, 'clock_domain': 'ros_wall'},
             'clock_origin_ros_s': rows[0]['stamp_ros_s']-rows[0]['stamp_s'] if rows else None,
@@ -58,6 +58,11 @@ def window(rows, run_id, index):
             'source_rates_hz': {'pressure': 10, 'imu': 50, 'dvl': 10,
                                 'navigation': 10, 'thruster_state': 100},
             'samples': [s for s in rows if start <= s['stamp_s'] < start+5]}
+    if sensor_series is not None:
+        value['sensor_series'] = {
+            key: [row for row in series if start <= row['stamp_s'] < start+5]
+            for key, series in sensor_series.items()}
+    return value
 
 
 def main():
@@ -73,13 +78,22 @@ def main():
     output = args.output_root/run_id
     output.mkdir(parents=True)
     cache, counts, rows, truth, commands = {}, {}, [], [], []
+    sensor_series = {name: [] for name in (
+        'pressure', 'imu', 'dvl', 'navigation', 'thruster_state')}
+    epoch = None
     rclpy.init()
     node = rclpy.create_node('stonefish_integration_check')
 
     def remember(key, message):
+        from rosidl_runtime_py.convert import message_to_ordereddict
+
         stamp = message.header.stamp.sec + message.header.stamp.nanosec/1e9
         cache[key] = (message, stamp)
         counts[key] = counts.get(key, 0)+1
+        if epoch is not None and key in sensor_series:
+            sensor_series[key].append({
+                'stamp_s': node.get_clock().now().nanoseconds/1e9-epoch,
+                'source_stamp_ros_s': stamp, 'message': message_to_ordereddict(message)})
 
     subscriptions = []
     for key, topic, kind in [
@@ -173,7 +187,7 @@ def main():
                 rows.append(row)
                 for index in range(min(5, int(elapsed_ros//5))):
                     if index not in published_windows:
-                        incoming = window(rows, run_id, index)
+                        incoming = window(rows, run_id, index, sensor_series)
                         summary = summarize(incoming)
                         write_json(output/f'telemetry_window_{index}.json', incoming)
                         write_json(output/f'monitoring_summary_{index}.json', summary)
@@ -188,7 +202,7 @@ def main():
                               'frame_id': 'map_enu'})
             for index in range(5):
                 if index not in published_windows:
-                    incoming = window(rows, run_id, index)
+                    incoming = window(rows, run_id, index, sensor_series)
                     window_publisher.publish(String(data=json.dumps(incoming)))
                     summary_publisher.publish(String(data=json.dumps(summarize(incoming))))
             if args.finish_grace > 0:
@@ -212,7 +226,7 @@ def main():
         write_json(output/'evaluation_ground_truth.json', truth)
         write_json(output/'commands.json', commands)
     for index in range(5):
-        incoming = window(rows, run_id, index)
+        incoming = window(rows, run_id, index, sensor_series)
         write_json(output/f'telemetry_window_{index}.json', incoming)
         write_json(output/f'monitoring_summary_{index}.json', summarize(incoming))
     packets = [{'sequence': s['sequence'], 'sent_s': s['stamp_s'], 'sample': s} for s in rows]

@@ -1,5 +1,6 @@
 """Проверка окна телеметрии и подготовка JSON-сводки первого агента."""
 
+import copy
 import json
 import math
 from pathlib import Path
@@ -44,6 +45,11 @@ def stats(values, unit):
 
 
 def validate_window(window):
+    from .diagnostic import reject_labels
+
+    if not isinstance(window, dict):
+        raise ValueError('Telemetry window must be an object')
+    reject_labels(window)
     if window.get('schema_version') != '1.0':
         raise ValueError('Unsupported schema_version')
     for key in ('run_id', 'vehicle_id', 'window_id', 'frame_id', 'body_frame_id'):
@@ -62,6 +68,17 @@ def validate_window(window):
         rate = window.get('source_rates_hz', {}).get(source)
         if not finite(rate) or rate <= 0:
             raise ValueError(f'Invalid source rate: {source}')
+    if 'sensor_series' in window:
+        if not isinstance(window['sensor_series'], dict):
+            raise ValueError('sensor_series must be an object')
+        for series in window['sensor_series'].values():
+            if not isinstance(series, list):
+                raise ValueError('Each sensor series must be an array')
+            for entry in series:
+                stamp = entry.get('stamp_s')
+                if (not finite(stamp) or not clock['start_s'] <= stamp < clock['end_s']
+                        or not isinstance(entry.get('message'), dict)):
+                    raise ValueError('Invalid native sensor reading')
     for key in ('ground_truth', 'expected_class', 'fault_label'):
         if key in window:
             raise ValueError('Evaluation fields cannot enter monitoring')
@@ -93,7 +110,9 @@ def validate_window(window):
     return window
 
 
-def summarize(window):
+def summarize(window, navigation_tracker=None):
+    from .navigation import dvl_residuals
+
     validate_window(window)
     samples = window['samples']
     required = ('pressure', 'imu', 'dvl', 'navigation', 'thruster_state')
@@ -111,6 +130,10 @@ def summarize(window):
             missing.add('thruster_mapping')
     if not samples:
         missing.update(required)
+    navigation_values = (navigation_tracker.residuals(window) if navigation_tracker is not None
+                         else dvl_residuals(samples))
+    if navigation_tracker is not None and not navigation_values:
+        missing.add('navigation_reference')
     thrusters = {}
     for ident in THRUSTER_IDS:
         rows = [t for s in samples for t in (s.get('thrusters') or []) if t['id'] == ident]
@@ -126,7 +149,11 @@ def summarize(window):
         pose = sample.get('position_estimate_m')
         if forecast and forecast.get('valid') and pose:
             residuals.append(math.dist(pose, forecast['position_m']))
-    complete = window.get('complete', False) and len(samples) >= 45
+    rate = window.get('sample_rate_hz', 10.0)
+    if not finite(rate) or rate <= 0:
+        raise ValueError('Invalid sample rate')
+    expected_count = (window['window']['end_s']-window['window']['start_s'])*rate
+    complete = window.get('complete', False) and len(samples) >= 0.9*expected_count
     depth = stats([s.get('depth_m') for s in samples], 'm')
     q_last = next((s.get('orientation_xyzw') for s in reversed(samples)
                    if s.get('orientation_xyzw')), None)
@@ -154,10 +181,20 @@ def summarize(window):
                      if len(poses) > 1 else None,
                      'dvl_speed_m_s': stats(speeds, 'm/s'),
                      'position_prediction_residual_m': stats(residuals, 'm'),
+                     'navigation_dead_reckoning_residual_m': stats(navigation_values, 'm'),
                      'communication': window.get('communication', {})},
+        'telemetry': copy.deepcopy({
+            'sample_rate_hz': rate,
+            'source_rates_hz': window['source_rates_hz'],
+            'complete': window.get('complete', False),
+            'samples': samples,
+            **({'sensor_series': window['sensor_series']} if 'sensor_series' in window else {}),
+        }),
         'observations': [], 'summary': '',
         'limitations': ['Диагноз формирует отдельный диагностический агент.',
                         'Прогноз движения отсутствует, если нет независимого эталона.',
+                        'Локальный отсчёт по DVL привязан к начальной навигационной оценке '
+                        'и не обнаруживает постоянное начальное смещение.',
                         'Расчётные установившиеся RPM относятся к модели 400 рад/с. '
                         'Переходные процессы оцениваются отдельно.']})
     if depth['valid']:

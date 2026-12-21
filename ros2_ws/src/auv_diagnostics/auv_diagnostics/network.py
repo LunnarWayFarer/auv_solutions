@@ -132,3 +132,62 @@ def replay(packets, *, seed=1, delay_s=0.1, loss=0.0, jitter_s=0.0,
             'latency_max_ms': 1000*max(latencies) if latencies else None,
             'observed_events': observer.events, 'deliveries': deliveries,
             'evaluation_events': channel.truth}
+
+
+def replay_network(packets, changes=(), *, seed=1, delay_s=0.1, loss=0.0, jitter_s=0.0):
+    """Несколько логических узлов и направленных связей, без физики акустики и DTN."""
+    if not packets:
+        raise ValueError('No packets')
+    pending = sorted(copy.deepcopy(packets), key=lambda p: p['sent_s'])
+    for packet in pending:
+        if (not isinstance(packet.get('sender'), str) or not packet['sender']
+                or not isinstance(packet.get('receiver'), str) or not packet['receiver']
+                or packet['sent_s'] < 0):
+            raise ValueError('Expected packet endpoints and nonnegative send time')
+    if len({(p['sender'], p['receiver'], p['sequence']) for p in pending}) != len(pending):
+        raise ValueError('Duplicate packet sequence on the same link')
+    changes = sorted(copy.deepcopy(changes), key=lambda e: e['stamp_s'])
+    channel = Channel(seed, delay_s, loss, jitter_s)
+    receivers, delivered, observed = {}, [], []
+    # Наблюдения разделены по приёмникам. sequence уникален у отправителя для приёмника.
+    for packet in pending:
+        observer = receivers.setdefault(packet['receiver'], Observer())
+        observer.expect(packet['sender'], packet['sent_s'])
+    end = max(p['sent_s'] for p in pending)
+    duration = max([end] + [e['stamp_s'] for e in changes])+delay_s+jitter_s+0.1
+    index = change_index = 0
+    for step in range(int(duration*100)+2):
+        now = step/100
+        while change_index < len(changes) and changes[change_index]['stamp_s'] <= now:
+            event = changes[change_index]
+            if event['kind'] == 'node':
+                channel.set_node(event['node'], event['available'], event['stamp_s'])
+            elif event['kind'] == 'link':
+                channel.set_link(event['sender'], event['receiver'], event['available'],
+                                 event['stamp_s'])
+            else:
+                raise ValueError('Unsupported network event')
+            change_index += 1
+        while index < len(pending) and pending[index]['sent_s'] <= now:
+            packet = pending[index]
+            channel.send(packet['sender'], packet['receiver'], packet, packet['sent_s'])
+            index += 1
+        for delivery in channel.receive(now):
+            if receivers[delivery['receiver']].accept(delivery):
+                delivered.append(delivery)
+        if now <= end:
+            for observer in receivers.values():
+                observer.tick(now)
+    for receiver, observer in receivers.items():
+        observed.extend({**event, 'receiver': receiver} for event in observer.events)
+    links = []
+    for sender, receiver in sorted({(p['sender'], p['receiver']) for p in pending}):
+        sent = sum(p['sender'] == sender and p['receiver'] == receiver for p in pending)
+        received = [d for d in delivered if (d['sender'], d['receiver']) == (sender, receiver)]
+        delays = [d['received_s']-d['packet']['sent_s'] for d in received]
+        links.append({'sender': sender, 'receiver': receiver, 'sent_count': sent,
+                      'received_unique_count': len(received), 'pdr': len(received)/sent,
+                      'loss_pct': 100*(sent-len(received))/sent,
+                      'latency_mean_ms': 1000*sum(delays)/len(delays) if delays else None})
+    return {'scope': 'logical_network_replay', 'links': links, 'deliveries': delivered,
+            'observed_events': observed, 'evaluation_events': channel.truth}

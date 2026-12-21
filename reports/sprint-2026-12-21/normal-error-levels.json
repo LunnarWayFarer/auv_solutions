@@ -1,0 +1,347 @@
+{
+  "interval_s": [
+    10,
+    20
+  ],
+  "runs": {
+    "normal_0.2": {
+      "depth_measurement_minus_truth_m": {
+        "count": 100,
+        "mean": 6.347055503397315e-10,
+        "population_std": 5.313559650548322e-10,
+        "abs_p99": 1.8232340082136034e-09,
+        "min": 4.53912463171946e-11,
+        "max": 1.8642838384153038e-09
+      },
+      "position_estimate_error_norm_m": {
+        "count": 100,
+        "mean": 0.017078746839169528,
+        "population_std": 0.0066607075586685195,
+        "abs_p99": 0.03390871431675575,
+        "min": 0.0031689406272216326,
+        "max": 0.035250336169502
+      },
+      "horizontal_left_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -7.308139970518824e-08,
+        "population_std": 2.2025133541790292e-07,
+        "abs_p99": 1.093823016162787e-06,
+        "min": -1.3387084436544683e-06,
+        "max": -6.59383658785373e-12
+      },
+      "horizontal_right_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -7.308139970518824e-08,
+        "population_std": 2.2025133541790292e-07,
+        "abs_p99": 1.093823016162787e-06,
+        "min": -1.3387084436544683e-06,
+        "max": -6.59383658785373e-12
+      },
+      "vertical_front_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": 0.0,
+        "population_std": 0.0,
+        "abs_p99": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertical_rear_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": 0.0,
+        "population_std": 0.0,
+        "abs_p99": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "navigation_residual_by_window_m": [
+        {
+          "valid": true,
+          "mean": 0.026650408522186284,
+          "min": 0.0,
+          "max": 0.05527901120627321,
+          "change": 0.0328729487811903,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.027082428877748775,
+          "min": 0.006293543884380946,
+          "max": 0.052335241351983905,
+          "change": 0.01589213094336252,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.025722594163253704,
+          "min": 0.0073840321005953094,
+          "max": 0.05163013059334817,
+          "change": 0.004427003003598209,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.02524438649666456,
+          "min": 0.006506465229166101,
+          "max": 0.04520363431864734,
+          "change": -0.007372503457352266,
+          "unit": "m"
+        }
+      ]
+    },
+    "normal_0.3": {
+      "depth_measurement_minus_truth_m": {
+        "count": 100,
+        "mean": 2.7831891458163226e-09,
+        "population_std": 1.6757074401432077e-09,
+        "abs_p99": 5.67563773756774e-09,
+        "min": 2.930029552317137e-10,
+        "max": 5.746864317757172e-09
+      },
+      "position_estimate_error_norm_m": {
+        "count": 100,
+        "mean": 0.017397981675062513,
+        "population_std": 0.007887000394170342,
+        "abs_p99": 0.03688958281587579,
+        "min": 0.0036049396362604095,
+        "max": 0.037010294923806475
+      },
+      "horizontal_left_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -1.1012655477316003e-07,
+        "population_std": 3.321081849843681e-07,
+        "abs_p99": 1.6742121715651592e-06,
+        "min": -2.0080560716451146e-06,
+        "max": -1.5916157281026244e-12
+      },
+      "horizontal_right_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -1.1012655477316003e-07,
+        "population_std": 3.321081849843681e-07,
+        "abs_p99": 1.6742121715651592e-06,
+        "min": -2.0080560716451146e-06,
+        "max": -1.5916157281026244e-12
+      },
+      "vertical_front_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": 0.0,
+        "population_std": 0.0,
+        "abs_p99": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertical_rear_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": 0.0,
+        "population_std": 0.0,
+        "abs_p99": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "navigation_residual_by_window_m": [
+        {
+          "valid": true,
+          "mean": 0.02083076280473113,
+          "min": 0.0,
+          "max": 0.0441907195428856,
+          "change": 0.02171104396115325,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.02284826246612567,
+          "min": 0.0075832034802817225,
+          "max": 0.043726025242429946,
+          "change": -0.029693575060935957,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.020499101786965467,
+          "min": 0.006307187394156462,
+          "max": 0.046284077186717704,
+          "change": -0.016697578692314138,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.026667202730677127,
+          "min": 0.004881057109099584,
+          "max": 0.05312198696361448,
+          "change": -0.012590593546295412,
+          "unit": "m"
+        }
+      ]
+    },
+    "normal_0.45": {
+      "depth_measurement_minus_truth_m": {
+        "count": 100,
+        "mean": 2.1509046703727108e-08,
+        "population_std": 4.6960682888718864e-08,
+        "abs_p99": 1.6764161170357283e-07,
+        "min": -1.6764161170357283e-07,
+        "max": 3.67663097300408e-07
+      },
+      "position_estimate_error_norm_m": {
+        "count": 100,
+        "mean": 0.015773550011304253,
+        "population_std": 0.006089573751612329,
+        "abs_p99": 0.030701110363046912,
+        "min": 0.004202526226475409,
+        "max": 0.03566894993296055
+      },
+      "horizontal_left_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -1.6466738088638523e-07,
+        "population_std": 4.958195537305983e-07,
+        "abs_p99": 2.4610992568341317e-06,
+        "min": -3.0120920655463124e-06,
+        "max": -1.0913936421275139e-11
+      },
+      "horizontal_right_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -1.6466738088638523e-07,
+        "population_std": 4.958195537305983e-07,
+        "abs_p99": 2.4610992568341317e-06,
+        "min": -3.0120920655463124e-06,
+        "max": -1.0913936421275139e-11
+      },
+      "vertical_front_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": 0.0,
+        "population_std": 0.0,
+        "abs_p99": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertical_rear_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": 1.2176245305580964,
+        "population_std": 5.107629105480511,
+        "abs_p99": 25.908301506334357,
+        "min": 0.0,
+        "max": 31.708681635148462
+      },
+      "navigation_residual_by_window_m": [
+        {
+          "valid": true,
+          "mean": 0.015364184350201546,
+          "min": 0.0,
+          "max": 0.027333260902923578,
+          "change": 0.013739190031978888,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.018898517328188542,
+          "min": 0.0049338771193030324,
+          "max": 0.040992319927706654,
+          "change": -0.008407081903981322,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.01644441056476401,
+          "min": 0.0025234677742424975,
+          "max": 0.0318035869556512,
+          "change": -0.01448904909987725,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.017034104505741762,
+          "min": 0.0023565077173462235,
+          "max": 0.030350124393186177,
+          "change": -0.010818485059632926,
+          "unit": "m"
+        }
+      ]
+    },
+    "normal_vertical": {
+      "depth_measurement_minus_truth_m": {
+        "count": 100,
+        "mean": 0.001917238790048925,
+        "population_std": 0.0035112223572688348,
+        "abs_p99": 0.008693577452433487,
+        "min": -2.2796700704930117e-07,
+        "max": 0.008695681453887438
+      },
+      "position_estimate_error_norm_m": {
+        "count": 100,
+        "mean": 0.015938600020266293,
+        "population_std": 0.007274695614378387,
+        "abs_p99": 0.03209552107143904,
+        "min": 0.003839422858428696,
+        "max": 0.03209552107143904
+      },
+      "horizontal_left_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -1.088807221094612e-07,
+        "population_std": 3.276052774442673e-07,
+        "abs_p99": 1.6079129636636935e-06,
+        "min": -2.0080560716451146e-06,
+        "max": -1.5916157281026244e-12
+      },
+      "horizontal_right_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -1.088807221094612e-07,
+        "population_std": 3.276052774442673e-07,
+        "abs_p99": 1.6079129636636935e-06,
+        "min": -2.0080560716451146e-06,
+        "max": -1.5916157281026244e-12
+      },
+      "vertical_front_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -7.259189260366839e-08,
+        "population_std": 2.1840343103742472e-07,
+        "abs_p99": 1.0719465990405297e-06,
+        "min": -1.3387084436544683e-06,
+        "max": -6.59383658785373e-12
+      },
+      "vertical_rear_rpm_minus_setpoint": {
+        "count": 100,
+        "mean": -7.259189260366839e-08,
+        "population_std": 2.1840343103742472e-07,
+        "abs_p99": 1.0719465990405297e-06,
+        "min": -1.3387084436544683e-06,
+        "max": -6.59383658785373e-12
+      },
+      "navigation_residual_by_window_m": [
+        {
+          "valid": true,
+          "mean": 0.01673122846852503,
+          "min": 0.0,
+          "max": 0.03137399270503095,
+          "change": 0.018021785083301965,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.017287604881814043,
+          "min": 0.005808277640829114,
+          "max": 0.03498704863451603,
+          "change": 0.0013551831432302673,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.016227429964953122,
+          "min": 0.004752324521063934,
+          "max": 0.03666260628062247,
+          "change": 0.004048869945277946,
+          "unit": "m"
+        },
+        {
+          "valid": true,
+          "mean": 0.019869749915878632,
+          "min": 0.006448910685277666,
+          "max": 0.04079813107116305,
+          "change": -0.01019563465106247,
+          "unit": "m"
+        }
+      ]
+    }
+  },
+  "scope": "observed simulation sensor, time-alignment and settled model errors; not hardware noise",
+  "truth_is_evaluation_only": true,
+  "transient_windows_excluded": true
+}

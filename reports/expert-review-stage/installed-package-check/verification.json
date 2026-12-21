@@ -1,0 +1,16 @@
+{
+  "scope": "ROS2 monitoring + diagnostic HTTP interface + report persistence",
+  "llm_inference_tested": false,
+  "model": "http-test-double",
+  "checks": {
+    "case_0_ok": true,
+    "case_1_invalid_response": true,
+    "case_2_model_error": true,
+    "case_3_insufficient_data": true,
+    "four_persisted_reports": true,
+    "all_identity_preserved": true,
+    "api_health": true,
+    "api_diagnose": true,
+    "api_bad_json": true
+  }
+}

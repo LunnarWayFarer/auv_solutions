@@ -1,0 +1,605 @@
+{
+  "scope": "simulation test plan; parameter values require pilot calibration",
+  "cases": [
+    {
+      "id": "normal-01",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 5,
+        "seed": 1000,
+        "window_s": 5,
+        "command": 0.1,
+        "profile": "steady"
+      }
+    },
+    {
+      "id": "normal-02",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 6,
+        "seed": 1001,
+        "window_s": 5,
+        "command": 0.12000000000000001,
+        "profile": "slowdown"
+      }
+    },
+    {
+      "id": "normal-03",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 7,
+        "seed": 1002,
+        "window_s": 5,
+        "command": 0.14,
+        "profile": "reverse"
+      }
+    },
+    {
+      "id": "normal-04",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 8,
+        "seed": 1003,
+        "window_s": 5,
+        "command": 0.16,
+        "profile": "startup"
+      }
+    },
+    {
+      "id": "normal-05",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 9,
+        "seed": 1004,
+        "window_s": 5,
+        "command": 0.18,
+        "profile": "turn"
+      }
+    },
+    {
+      "id": "normal-06",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 10,
+        "seed": 1005,
+        "window_s": 5,
+        "command": 0.2,
+        "profile": "steady"
+      }
+    },
+    {
+      "id": "normal-07",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 11,
+        "seed": 1006,
+        "window_s": 5,
+        "command": 0.22,
+        "profile": "slowdown"
+      }
+    },
+    {
+      "id": "normal-08",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 12,
+        "seed": 1007,
+        "window_s": 5,
+        "command": 0.24000000000000002,
+        "profile": "reverse"
+      }
+    },
+    {
+      "id": "normal-09",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 13,
+        "seed": 1008,
+        "window_s": 5,
+        "command": 0.26,
+        "profile": "startup"
+      }
+    },
+    {
+      "id": "normal-10",
+      "expected_class": "normal",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": null,
+        "depth_m": 14,
+        "seed": 1009,
+        "window_s": 5,
+        "command": 0.28,
+        "profile": "turn"
+      }
+    },
+    {
+      "id": "propulsion-01",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 5,
+        "seed": 1010,
+        "window_s": 5,
+        "thruster": "horizontal_left",
+        "target_rpm_fraction": 0,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-02",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 6,
+        "seed": 1011,
+        "window_s": 5,
+        "thruster": "horizontal_right",
+        "target_rpm_fraction": 0.15,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-03",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 7,
+        "seed": 1012,
+        "window_s": 5,
+        "thruster": "vertical_front",
+        "target_rpm_fraction": 0.3,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-04",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 8,
+        "seed": 1013,
+        "window_s": 5,
+        "thruster": "vertical_rear",
+        "target_rpm_fraction": 0.5,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-05",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 9,
+        "seed": 1014,
+        "window_s": 5,
+        "thruster": "horizontal_left",
+        "target_rpm_fraction": 0.6,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-06",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 10,
+        "seed": 1015,
+        "window_s": 5,
+        "thruster": "horizontal_right",
+        "target_rpm_fraction": 0,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-07",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 11,
+        "seed": 1016,
+        "window_s": 5,
+        "thruster": "vertical_front",
+        "target_rpm_fraction": 0.15,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-08",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 12,
+        "seed": 1017,
+        "window_s": 5,
+        "thruster": "vertical_rear",
+        "target_rpm_fraction": 0.3,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-09",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 13,
+        "seed": 1018,
+        "window_s": 5,
+        "thruster": "horizontal_left",
+        "target_rpm_fraction": 0.5,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "propulsion-10",
+      "expected_class": "propulsion",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 14,
+        "seed": 1019,
+        "window_s": 5,
+        "thruster": "horizontal_right",
+        "target_rpm_fraction": 0.6,
+        "command": 0.3
+      }
+    },
+    {
+      "id": "navigation-01",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 5,
+        "seed": 1020,
+        "window_s": 5,
+        "drift_axis": "x",
+        "drift_rate_m_s": 0.1,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-02",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 6,
+        "seed": 1021,
+        "window_s": 5,
+        "drift_axis": "y",
+        "drift_rate_m_s": 0.15,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-03",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 7,
+        "seed": 1022,
+        "window_s": 5,
+        "drift_axis": "x",
+        "drift_rate_m_s": 0.2,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-04",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 8,
+        "seed": 1023,
+        "window_s": 5,
+        "drift_axis": "y",
+        "drift_rate_m_s": 0.25,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-05",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 9,
+        "seed": 1024,
+        "window_s": 5,
+        "drift_axis": "x",
+        "drift_rate_m_s": 0.3,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-06",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 10,
+        "seed": 1025,
+        "window_s": 5,
+        "drift_axis": "y",
+        "drift_rate_m_s": 0.35,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-07",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 11,
+        "seed": 1026,
+        "window_s": 5,
+        "drift_axis": "x",
+        "drift_rate_m_s": 0.4,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-08",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 12,
+        "seed": 1027,
+        "window_s": 5,
+        "drift_axis": "y",
+        "drift_rate_m_s": 0.45,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-09",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 13,
+        "seed": 1028,
+        "window_s": 5,
+        "drift_axis": "x",
+        "drift_rate_m_s": 0.5,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "navigation-10",
+      "expected_class": "navigation",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 14,
+        "seed": 1029,
+        "window_s": 5,
+        "drift_axis": "y",
+        "drift_rate_m_s": 0.55,
+        "source": "navigation estimate only; DVL and IMU unchanged"
+      }
+    },
+    {
+      "id": "communication-01",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 5,
+        "seed": 1030,
+        "window_s": 5,
+        "profile": "delay",
+        "delay_s": 0.3,
+        "loss_probability": 0.05,
+        "outage_duration_s": 4
+      }
+    },
+    {
+      "id": "communication-02",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 6,
+        "seed": 1031,
+        "window_s": 5,
+        "profile": "loss",
+        "delay_s": 0.4,
+        "loss_probability": 0.08,
+        "outage_duration_s": 5
+      }
+    },
+    {
+      "id": "communication-03",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 7,
+        "seed": 1032,
+        "window_s": 5,
+        "profile": "node_outage",
+        "delay_s": 0.5,
+        "loss_probability": 0.11,
+        "outage_duration_s": 6
+      }
+    },
+    {
+      "id": "communication-04",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 8,
+        "seed": 1033,
+        "window_s": 5,
+        "profile": "link_outage",
+        "delay_s": 0.6,
+        "loss_probability": 0.14,
+        "outage_duration_s": 4
+      }
+    },
+    {
+      "id": "communication-05",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 9,
+        "seed": 1034,
+        "window_s": 5,
+        "profile": "recovery",
+        "delay_s": 0.7,
+        "loss_probability": 0.17,
+        "outage_duration_s": 5
+      }
+    },
+    {
+      "id": "communication-06",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 10,
+        "seed": 1035,
+        "window_s": 5,
+        "profile": "delay",
+        "delay_s": 0.8,
+        "loss_probability": 0.2,
+        "outage_duration_s": 6
+      }
+    },
+    {
+      "id": "communication-07",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 11,
+        "seed": 1036,
+        "window_s": 5,
+        "profile": "loss",
+        "delay_s": 0.9,
+        "loss_probability": 0.23,
+        "outage_duration_s": 4
+      }
+    },
+    {
+      "id": "communication-08",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 12,
+        "seed": 1037,
+        "window_s": 5,
+        "profile": "node_outage",
+        "delay_s": 1.0,
+        "loss_probability": 0.26,
+        "outage_duration_s": 5
+      }
+    },
+    {
+      "id": "communication-09",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 13,
+        "seed": 1038,
+        "window_s": 5,
+        "profile": "link_outage",
+        "delay_s": 1.1,
+        "loss_probability": 0.29,
+        "outage_duration_s": 6
+      }
+    },
+    {
+      "id": "communication-10",
+      "expected_class": "communication",
+      "status": "planned_not_executed",
+      "parameters": {
+        "duration_s": 30,
+        "fault_start_s": 10,
+        "depth_m": 14,
+        "seed": 1039,
+        "window_s": 5,
+        "profile": "recovery",
+        "delay_s": 1.2,
+        "loss_probability": 0.32,
+        "outage_duration_s": 4
+      }
+    }
+  ]
+}

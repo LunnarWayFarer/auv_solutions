@@ -1,0 +1,10 @@
+FROM auv-ardusub:latest
+
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+COPY ros2_ws/src/auv_diagnostics /workspace/ros2_ws/src/auv_diagnostics
+COPY scripts /workspace/scripts
+COPY scenarios /workspace/scenarios
+COPY knowledge /workspace/knowledge
+RUN source /opt/ros/humble/setup.bash \
+    && cd /workspace/ros2_ws \
+    && colcon build --packages-select auv_diagnostics

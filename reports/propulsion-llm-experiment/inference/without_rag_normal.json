@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "run_id": "propulsion-channel-experiment",
+  "vehicle_id": "auv_01",
+  "window_id": "w0001",
+  "window": {
+    "start_s": 5.0,
+    "end_s": 10.0,
+    "clock_domain": "ros_wall"
+  },
+  "status": "ok",
+  "anomaly_type": "navigation",
+  "confidence": null,
+  "evidence": [
+    {
+      "field": "features.dvl_speed_m_s.mean",
+      "value": 0.1566448888680048
+    }
+  ],
+  "recommendations": [
+    "Verify the DVL (Differential Velocity Lidar) speed measurement for accuracy."
+  ],
+  "rag_references": [],
+  "context": [],
+  "model": "qwen2.5:1.5b",
+  "retrieval_backend": "none",
+  "requires_operator_review": true,
+  "latency_ms": 1285.5310009999812
+}

@@ -27,6 +27,11 @@ jobs:
           'cd /workspace/ros2_ws && colcon test --return-code-on-test-failure && colcon test-result --all --verbose'
       - name: Four-node smoke test
         run: docker run --rm --mount type=bind,source="$PWD",target=/host auv-week1 python3 /workspace/scripts/check_ros_demo.py --output-root /host/artifacts
+      - name: Monitoring and diagnostic interface
+        run: >-
+          docker run --rm --mount type=bind,source="$PWD",target=/host auv-week1
+          python3 /workspace/scripts/check_diagnostic_pipeline.py
+          --root /host --output /host/artifacts/diagnostic-http-check
       - uses: actions/upload-artifact@v4
         if: always()
         with:

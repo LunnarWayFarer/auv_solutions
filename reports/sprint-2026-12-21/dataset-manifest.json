@@ -1,0 +1,894 @@
+{
+  "schema_version": "1.0",
+  "window_seconds": 5,
+  "cases": [
+    {
+      "id": "normal_0.2",
+      "configuration": {
+        "id": "normal_0.2",
+        "case": "normal_steady",
+        "command": 0.2,
+        "split": "calibration"
+      },
+      "split": "calibration",
+      "run_id": "run-35e64db4a86f",
+      "source_run_id": "run-35e64db4a86f",
+      "source_type": "fresh_stonefish",
+      "annotation": "normal_0.2/evaluation.json",
+      "windows": [
+        "normal_0.2/window_0.json",
+        "normal_0.2/window_1.json",
+        "normal_0.2/window_2.json",
+        "normal_0.2/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.2/summary_0.json",
+        "normal_0.2/summary_1.json",
+        "normal_0.2/summary_2.json",
+        "normal_0.2/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_0.3",
+      "configuration": {
+        "id": "normal_0.3",
+        "case": "normal_steady",
+        "command": 0.3,
+        "split": "calibration"
+      },
+      "split": "calibration",
+      "run_id": "run-1a664c8a4440",
+      "source_run_id": "run-1a664c8a4440",
+      "source_type": "fresh_stonefish",
+      "annotation": "normal_0.3/evaluation.json",
+      "windows": [
+        "normal_0.3/window_0.json",
+        "normal_0.3/window_1.json",
+        "normal_0.3/window_2.json",
+        "normal_0.3/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.3/summary_0.json",
+        "normal_0.3/summary_1.json",
+        "normal_0.3/summary_2.json",
+        "normal_0.3/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_0.45",
+      "configuration": {
+        "id": "normal_0.45",
+        "case": "normal_steady",
+        "command": 0.45,
+        "split": "calibration"
+      },
+      "split": "calibration",
+      "run_id": "run-599089f3c9c2",
+      "source_run_id": "run-599089f3c9c2",
+      "source_type": "fresh_stonefish",
+      "annotation": "normal_0.45/evaluation.json",
+      "windows": [
+        "normal_0.45/window_0.json",
+        "normal_0.45/window_1.json",
+        "normal_0.45/window_2.json",
+        "normal_0.45/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.45/summary_0.json",
+        "normal_0.45/summary_1.json",
+        "normal_0.45/summary_2.json",
+        "normal_0.45/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_vertical",
+      "configuration": {
+        "id": "normal_vertical",
+        "case": "normal_steady",
+        "vertical-command": 0.2,
+        "split": "calibration"
+      },
+      "split": "calibration",
+      "run_id": "run-39f1f2d267eb",
+      "source_run_id": "run-39f1f2d267eb",
+      "source_type": "fresh_stonefish",
+      "annotation": "normal_vertical/evaluation.json",
+      "windows": [
+        "normal_vertical/window_0.json",
+        "normal_vertical/window_1.json",
+        "normal_vertical/window_2.json",
+        "normal_vertical/window_3.json"
+      ],
+      "summaries": [
+        "normal_vertical/summary_0.json",
+        "normal_vertical/summary_1.json",
+        "normal_vertical/summary_2.json",
+        "normal_vertical/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_deceleration",
+      "configuration": {
+        "id": "normal_deceleration",
+        "case": "normal_deceleration",
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-243e75381f80",
+      "source_run_id": "run-243e75381f80",
+      "source_type": "fresh_stonefish",
+      "annotation": "normal_deceleration/evaluation.json",
+      "windows": [
+        "normal_deceleration/window_0.json",
+        "normal_deceleration/window_1.json",
+        "normal_deceleration/window_2.json",
+        "normal_deceleration/window_3.json"
+      ],
+      "summaries": [
+        "normal_deceleration/summary_0.json",
+        "normal_deceleration/summary_1.json",
+        "normal_deceleration/summary_2.json",
+        "normal_deceleration/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_reverse",
+      "configuration": {
+        "id": "normal_reverse",
+        "case": "normal_reverse",
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-a14f20c6b960",
+      "source_run_id": "run-a14f20c6b960",
+      "source_type": "fresh_stonefish",
+      "annotation": "normal_reverse/evaluation.json",
+      "windows": [
+        "normal_reverse/window_0.json",
+        "normal_reverse/window_1.json",
+        "normal_reverse/window_2.json",
+        "normal_reverse/window_3.json"
+      ],
+      "summaries": [
+        "normal_reverse/summary_0.json",
+        "normal_reverse/summary_1.json",
+        "normal_reverse/summary_2.json",
+        "normal_reverse/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_0",
+      "configuration": {
+        "id": "navigation_0",
+        "case": "navigation_jump",
+        "navigation-size": 0.5,
+        "navigation-rate": 0.6,
+        "fault-start": 8,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-2a6aad221330",
+      "source_run_id": "run-2a6aad221330",
+      "source_type": "fresh_stonefish",
+      "annotation": "navigation_0/evaluation.json",
+      "windows": [
+        "navigation_0/window_0.json",
+        "navigation_0/window_1.json",
+        "navigation_0/window_2.json",
+        "navigation_0/window_3.json"
+      ],
+      "summaries": [
+        "navigation_0/summary_0.json",
+        "navigation_0/summary_1.json",
+        "navigation_0/summary_2.json",
+        "navigation_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_1",
+      "configuration": {
+        "id": "navigation_1",
+        "case": "navigation_jump",
+        "navigation-size": 1.5,
+        "navigation-rate": 0.6,
+        "fault-start": 12,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-94211a0f5467",
+      "source_run_id": "run-94211a0f5467",
+      "source_type": "fresh_stonefish",
+      "annotation": "navigation_1/evaluation.json",
+      "windows": [
+        "navigation_1/window_0.json",
+        "navigation_1/window_1.json",
+        "navigation_1/window_2.json",
+        "navigation_1/window_3.json"
+      ],
+      "summaries": [
+        "navigation_1/summary_0.json",
+        "navigation_1/summary_1.json",
+        "navigation_1/summary_2.json",
+        "navigation_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_2",
+      "configuration": {
+        "id": "navigation_2",
+        "case": "navigation_jump",
+        "navigation-size": 3,
+        "navigation-rate": 0.6,
+        "fault-start": 10,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-db1c28bc7cc6",
+      "source_run_id": "run-db1c28bc7cc6",
+      "source_type": "fresh_stonefish",
+      "annotation": "navigation_2/evaluation.json",
+      "windows": [
+        "navigation_2/window_0.json",
+        "navigation_2/window_1.json",
+        "navigation_2/window_2.json",
+        "navigation_2/window_3.json"
+      ],
+      "summaries": [
+        "navigation_2/summary_0.json",
+        "navigation_2/summary_1.json",
+        "navigation_2/summary_2.json",
+        "navigation_2/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_3",
+      "configuration": {
+        "id": "navigation_3",
+        "case": "navigation_ramp",
+        "navigation-size": 3,
+        "navigation-rate": 0.15,
+        "fault-start": 8,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-6cd7976bcca6",
+      "source_run_id": "run-6cd7976bcca6",
+      "source_type": "fresh_stonefish",
+      "annotation": "navigation_3/evaluation.json",
+      "windows": [
+        "navigation_3/window_0.json",
+        "navigation_3/window_1.json",
+        "navigation_3/window_2.json",
+        "navigation_3/window_3.json"
+      ],
+      "summaries": [
+        "navigation_3/summary_0.json",
+        "navigation_3/summary_1.json",
+        "navigation_3/summary_2.json",
+        "navigation_3/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_4",
+      "configuration": {
+        "id": "navigation_4",
+        "case": "navigation_ramp",
+        "navigation-size": 3,
+        "navigation-rate": 0.35,
+        "fault-start": 12,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-a305fc251075",
+      "source_run_id": "run-a305fc251075",
+      "source_type": "fresh_stonefish",
+      "annotation": "navigation_4/evaluation.json",
+      "windows": [
+        "navigation_4/window_0.json",
+        "navigation_4/window_1.json",
+        "navigation_4/window_2.json",
+        "navigation_4/window_3.json"
+      ],
+      "summaries": [
+        "navigation_4/summary_0.json",
+        "navigation_4/summary_1.json",
+        "navigation_4/summary_2.json",
+        "navigation_4/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_5",
+      "configuration": {
+        "id": "navigation_5",
+        "case": "navigation_recovery",
+        "navigation-size": 3,
+        "navigation-rate": 0.6,
+        "fault-start": 10,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-3cea25d6a891",
+      "source_run_id": "run-3cea25d6a891",
+      "source_type": "fresh_stonefish",
+      "annotation": "navigation_5/evaluation.json",
+      "windows": [
+        "navigation_5/window_0.json",
+        "navigation_5/window_1.json",
+        "navigation_5/window_2.json",
+        "navigation_5/window_3.json"
+      ],
+      "summaries": [
+        "navigation_5/summary_0.json",
+        "navigation_5/summary_1.json",
+        "navigation_5/summary_2.json",
+        "navigation_5/summary_3.json"
+      ]
+    },
+    {
+      "id": "horizontal_right_stop_0",
+      "configuration": {
+        "id": "horizontal_right_stop_0",
+        "case": "propulsion_stop",
+        "thruster": "horizontal_right",
+        "vertical-command": 0.2,
+        "fault-start": 8,
+        "remaining-thrust": 0.2,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-6ed056f1dd48",
+      "source_run_id": "run-6ed056f1dd48",
+      "source_type": "fresh_stonefish",
+      "annotation": "horizontal_right_stop_0/evaluation.json",
+      "windows": [
+        "horizontal_right_stop_0/window_0.json",
+        "horizontal_right_stop_0/window_1.json",
+        "horizontal_right_stop_0/window_2.json",
+        "horizontal_right_stop_0/window_3.json"
+      ],
+      "summaries": [
+        "horizontal_right_stop_0/summary_0.json",
+        "horizontal_right_stop_0/summary_1.json",
+        "horizontal_right_stop_0/summary_2.json",
+        "horizontal_right_stop_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "horizontal_right_stop_1",
+      "configuration": {
+        "id": "horizontal_right_stop_1",
+        "case": "propulsion_stop",
+        "thruster": "horizontal_right",
+        "vertical-command": 0.2,
+        "fault-start": 12,
+        "remaining-thrust": 0.5,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-831188b95947",
+      "source_run_id": "run-831188b95947",
+      "source_type": "fresh_stonefish",
+      "annotation": "horizontal_right_stop_1/evaluation.json",
+      "windows": [
+        "horizontal_right_stop_1/window_0.json",
+        "horizontal_right_stop_1/window_1.json",
+        "horizontal_right_stop_1/window_2.json",
+        "horizontal_right_stop_1/window_3.json"
+      ],
+      "summaries": [
+        "horizontal_right_stop_1/summary_0.json",
+        "horizontal_right_stop_1/summary_1.json",
+        "horizontal_right_stop_1/summary_2.json",
+        "horizontal_right_stop_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "horizontal_right_partial_0",
+      "configuration": {
+        "id": "horizontal_right_partial_0",
+        "case": "propulsion_partial",
+        "thruster": "horizontal_right",
+        "vertical-command": 0.2,
+        "fault-start": 8,
+        "remaining-thrust": 0.2,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-9a95989bef07",
+      "source_run_id": "run-9a95989bef07",
+      "source_type": "fresh_stonefish",
+      "annotation": "horizontal_right_partial_0/evaluation.json",
+      "windows": [
+        "horizontal_right_partial_0/window_0.json",
+        "horizontal_right_partial_0/window_1.json",
+        "horizontal_right_partial_0/window_2.json",
+        "horizontal_right_partial_0/window_3.json"
+      ],
+      "summaries": [
+        "horizontal_right_partial_0/summary_0.json",
+        "horizontal_right_partial_0/summary_1.json",
+        "horizontal_right_partial_0/summary_2.json",
+        "horizontal_right_partial_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "horizontal_right_partial_1",
+      "configuration": {
+        "id": "horizontal_right_partial_1",
+        "case": "propulsion_partial",
+        "thruster": "horizontal_right",
+        "vertical-command": 0.2,
+        "fault-start": 12,
+        "remaining-thrust": 0.5,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-43266e07990f",
+      "source_run_id": "run-43266e07990f",
+      "source_type": "fresh_stonefish",
+      "annotation": "horizontal_right_partial_1/evaluation.json",
+      "windows": [
+        "horizontal_right_partial_1/window_0.json",
+        "horizontal_right_partial_1/window_1.json",
+        "horizontal_right_partial_1/window_2.json",
+        "horizontal_right_partial_1/window_3.json"
+      ],
+      "summaries": [
+        "horizontal_right_partial_1/summary_0.json",
+        "horizontal_right_partial_1/summary_1.json",
+        "horizontal_right_partial_1/summary_2.json",
+        "horizontal_right_partial_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_front_stop_0",
+      "configuration": {
+        "id": "vertical_front_stop_0",
+        "case": "propulsion_stop",
+        "thruster": "vertical_front",
+        "vertical-command": 0.2,
+        "fault-start": 8,
+        "remaining-thrust": 0.2,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-87548b9646b5",
+      "source_run_id": "run-87548b9646b5",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_front_stop_0/evaluation.json",
+      "windows": [
+        "vertical_front_stop_0/window_0.json",
+        "vertical_front_stop_0/window_1.json",
+        "vertical_front_stop_0/window_2.json",
+        "vertical_front_stop_0/window_3.json"
+      ],
+      "summaries": [
+        "vertical_front_stop_0/summary_0.json",
+        "vertical_front_stop_0/summary_1.json",
+        "vertical_front_stop_0/summary_2.json",
+        "vertical_front_stop_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_front_stop_1",
+      "configuration": {
+        "id": "vertical_front_stop_1",
+        "case": "propulsion_stop",
+        "thruster": "vertical_front",
+        "vertical-command": 0.2,
+        "fault-start": 12,
+        "remaining-thrust": 0.5,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-82baefacf45b",
+      "source_run_id": "run-82baefacf45b",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_front_stop_1/evaluation.json",
+      "windows": [
+        "vertical_front_stop_1/window_0.json",
+        "vertical_front_stop_1/window_1.json",
+        "vertical_front_stop_1/window_2.json",
+        "vertical_front_stop_1/window_3.json"
+      ],
+      "summaries": [
+        "vertical_front_stop_1/summary_0.json",
+        "vertical_front_stop_1/summary_1.json",
+        "vertical_front_stop_1/summary_2.json",
+        "vertical_front_stop_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_front_partial_0",
+      "configuration": {
+        "id": "vertical_front_partial_0",
+        "case": "propulsion_partial",
+        "thruster": "vertical_front",
+        "vertical-command": 0.2,
+        "fault-start": 8,
+        "remaining-thrust": 0.2,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-fc3ead10382a",
+      "source_run_id": "run-fc3ead10382a",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_front_partial_0/evaluation.json",
+      "windows": [
+        "vertical_front_partial_0/window_0.json",
+        "vertical_front_partial_0/window_1.json",
+        "vertical_front_partial_0/window_2.json",
+        "vertical_front_partial_0/window_3.json"
+      ],
+      "summaries": [
+        "vertical_front_partial_0/summary_0.json",
+        "vertical_front_partial_0/summary_1.json",
+        "vertical_front_partial_0/summary_2.json",
+        "vertical_front_partial_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_front_partial_1",
+      "configuration": {
+        "id": "vertical_front_partial_1",
+        "case": "propulsion_partial",
+        "thruster": "vertical_front",
+        "vertical-command": 0.2,
+        "fault-start": 12,
+        "remaining-thrust": 0.5,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-e46572473d14",
+      "source_run_id": "run-e46572473d14",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_front_partial_1/evaluation.json",
+      "windows": [
+        "vertical_front_partial_1/window_0.json",
+        "vertical_front_partial_1/window_1.json",
+        "vertical_front_partial_1/window_2.json",
+        "vertical_front_partial_1/window_3.json"
+      ],
+      "summaries": [
+        "vertical_front_partial_1/summary_0.json",
+        "vertical_front_partial_1/summary_1.json",
+        "vertical_front_partial_1/summary_2.json",
+        "vertical_front_partial_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_rear_stop_0",
+      "configuration": {
+        "id": "vertical_rear_stop_0",
+        "case": "propulsion_stop",
+        "thruster": "vertical_rear",
+        "vertical-command": 0.2,
+        "fault-start": 8,
+        "remaining-thrust": 0.2,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-49a714bf9749",
+      "source_run_id": "run-49a714bf9749",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_rear_stop_0/evaluation.json",
+      "windows": [
+        "vertical_rear_stop_0/window_0.json",
+        "vertical_rear_stop_0/window_1.json",
+        "vertical_rear_stop_0/window_2.json",
+        "vertical_rear_stop_0/window_3.json"
+      ],
+      "summaries": [
+        "vertical_rear_stop_0/summary_0.json",
+        "vertical_rear_stop_0/summary_1.json",
+        "vertical_rear_stop_0/summary_2.json",
+        "vertical_rear_stop_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_rear_stop_1",
+      "configuration": {
+        "id": "vertical_rear_stop_1",
+        "case": "propulsion_stop",
+        "thruster": "vertical_rear",
+        "vertical-command": 0.2,
+        "fault-start": 12,
+        "remaining-thrust": 0.5,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-b2c45f5a4435",
+      "source_run_id": "run-b2c45f5a4435",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_rear_stop_1/evaluation.json",
+      "windows": [
+        "vertical_rear_stop_1/window_0.json",
+        "vertical_rear_stop_1/window_1.json",
+        "vertical_rear_stop_1/window_2.json",
+        "vertical_rear_stop_1/window_3.json"
+      ],
+      "summaries": [
+        "vertical_rear_stop_1/summary_0.json",
+        "vertical_rear_stop_1/summary_1.json",
+        "vertical_rear_stop_1/summary_2.json",
+        "vertical_rear_stop_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_rear_partial_0",
+      "configuration": {
+        "id": "vertical_rear_partial_0",
+        "case": "propulsion_partial",
+        "thruster": "vertical_rear",
+        "vertical-command": 0.2,
+        "fault-start": 8,
+        "remaining-thrust": 0.2,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-52acc19c9754",
+      "source_run_id": "run-52acc19c9754",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_rear_partial_0/evaluation.json",
+      "windows": [
+        "vertical_rear_partial_0/window_0.json",
+        "vertical_rear_partial_0/window_1.json",
+        "vertical_rear_partial_0/window_2.json",
+        "vertical_rear_partial_0/window_3.json"
+      ],
+      "summaries": [
+        "vertical_rear_partial_0/summary_0.json",
+        "vertical_rear_partial_0/summary_1.json",
+        "vertical_rear_partial_0/summary_2.json",
+        "vertical_rear_partial_0/summary_3.json"
+      ]
+    },
+    {
+      "id": "vertical_rear_partial_1",
+      "configuration": {
+        "id": "vertical_rear_partial_1",
+        "case": "propulsion_partial",
+        "thruster": "vertical_rear",
+        "vertical-command": 0.2,
+        "fault-start": 12,
+        "remaining-thrust": 0.5,
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-0fe118433df3",
+      "source_run_id": "run-0fe118433df3",
+      "source_type": "fresh_stonefish",
+      "annotation": "vertical_rear_partial_1/evaluation.json",
+      "windows": [
+        "vertical_rear_partial_1/window_0.json",
+        "vertical_rear_partial_1/window_1.json",
+        "vertical_rear_partial_1/window_2.json",
+        "vertical_rear_partial_1/window_3.json"
+      ],
+      "summaries": [
+        "vertical_rear_partial_1/summary_0.json",
+        "vertical_rear_partial_1/summary_1.json",
+        "vertical_rear_partial_1/summary_2.json",
+        "vertical_rear_partial_1/summary_3.json"
+      ]
+    },
+    {
+      "id": "horizontal_left_stop",
+      "configuration": {
+        "id": "horizontal_left_stop",
+        "case": "propulsion_stop",
+        "thruster": "horizontal_left",
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-571402fe8bca",
+      "source_run_id": "run-571402fe8bca",
+      "source_type": "fresh_stonefish",
+      "annotation": "horizontal_left_stop/evaluation.json",
+      "windows": [
+        "horizontal_left_stop/window_0.json",
+        "horizontal_left_stop/window_1.json",
+        "horizontal_left_stop/window_2.json",
+        "horizontal_left_stop/window_3.json"
+      ],
+      "summaries": [
+        "horizontal_left_stop/summary_0.json",
+        "horizontal_left_stop/summary_1.json",
+        "horizontal_left_stop/summary_2.json",
+        "horizontal_left_stop/summary_3.json"
+      ]
+    },
+    {
+      "id": "horizontal_left_partial",
+      "configuration": {
+        "id": "horizontal_left_partial",
+        "case": "propulsion_partial",
+        "thruster": "horizontal_left",
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-e46186e8dde8",
+      "source_run_id": "run-e46186e8dde8",
+      "source_type": "fresh_stonefish",
+      "annotation": "horizontal_left_partial/evaluation.json",
+      "windows": [
+        "horizontal_left_partial/window_0.json",
+        "horizontal_left_partial/window_1.json",
+        "horizontal_left_partial/window_2.json",
+        "horizontal_left_partial/window_3.json"
+      ],
+      "summaries": [
+        "horizontal_left_partial/summary_0.json",
+        "horizontal_left_partial/summary_1.json",
+        "horizontal_left_partial/summary_2.json",
+        "horizontal_left_partial/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_0.3_delay",
+      "configuration": {
+        "id": "normal_0.3_delay",
+        "case": "delay",
+        "source": "normal_0.3",
+        "split": "test"
+      },
+      "split": "calibration",
+      "run_id": "run-1a664c8a4440-delay",
+      "source_run_id": "run-1a664c8a4440",
+      "source_type": "recorded_network_replay",
+      "annotation": "normal_0.3_delay/evaluation.json",
+      "windows": [
+        "normal_0.3_delay/window_0.json",
+        "normal_0.3_delay/window_1.json",
+        "normal_0.3_delay/window_2.json",
+        "normal_0.3_delay/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.3_delay/summary_0.json",
+        "normal_0.3_delay/summary_1.json",
+        "normal_0.3_delay/summary_2.json",
+        "normal_0.3_delay/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_0.3_loss",
+      "configuration": {
+        "id": "normal_0.3_loss",
+        "case": "loss",
+        "source": "normal_0.3",
+        "split": "test"
+      },
+      "split": "calibration",
+      "run_id": "run-1a664c8a4440-loss",
+      "source_run_id": "run-1a664c8a4440",
+      "source_type": "recorded_network_replay",
+      "annotation": "normal_0.3_loss/evaluation.json",
+      "windows": [
+        "normal_0.3_loss/window_0.json",
+        "normal_0.3_loss/window_1.json",
+        "normal_0.3_loss/window_2.json",
+        "normal_0.3_loss/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.3_loss/summary_0.json",
+        "normal_0.3_loss/summary_1.json",
+        "normal_0.3_loss/summary_2.json",
+        "normal_0.3_loss/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_0.3_link_outage",
+      "configuration": {
+        "id": "normal_0.3_link_outage",
+        "case": "link_outage",
+        "source": "normal_0.3",
+        "split": "test"
+      },
+      "split": "calibration",
+      "run_id": "run-1a664c8a4440-link_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "source_type": "recorded_network_replay",
+      "annotation": "normal_0.3_link_outage/evaluation.json",
+      "windows": [
+        "normal_0.3_link_outage/window_0.json",
+        "normal_0.3_link_outage/window_1.json",
+        "normal_0.3_link_outage/window_2.json",
+        "normal_0.3_link_outage/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.3_link_outage/summary_0.json",
+        "normal_0.3_link_outage/summary_1.json",
+        "normal_0.3_link_outage/summary_2.json",
+        "normal_0.3_link_outage/summary_3.json"
+      ]
+    },
+    {
+      "id": "normal_0.3_node_outage",
+      "configuration": {
+        "id": "normal_0.3_node_outage",
+        "case": "node_outage",
+        "source": "normal_0.3",
+        "split": "test"
+      },
+      "split": "calibration",
+      "run_id": "run-1a664c8a4440-node_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "source_type": "recorded_network_replay",
+      "annotation": "normal_0.3_node_outage/evaluation.json",
+      "windows": [
+        "normal_0.3_node_outage/window_0.json",
+        "normal_0.3_node_outage/window_1.json",
+        "normal_0.3_node_outage/window_2.json",
+        "normal_0.3_node_outage/window_3.json"
+      ],
+      "summaries": [
+        "normal_0.3_node_outage/summary_0.json",
+        "normal_0.3_node_outage/summary_1.json",
+        "normal_0.3_node_outage/summary_2.json",
+        "normal_0.3_node_outage/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_2_delay",
+      "configuration": {
+        "id": "navigation_2_delay",
+        "case": "delay",
+        "source": "navigation_2",
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-db1c28bc7cc6-delay",
+      "source_run_id": "run-db1c28bc7cc6",
+      "source_type": "recorded_network_replay",
+      "annotation": "navigation_2_delay/evaluation.json",
+      "windows": [
+        "navigation_2_delay/window_0.json",
+        "navigation_2_delay/window_1.json",
+        "navigation_2_delay/window_2.json",
+        "navigation_2_delay/window_3.json"
+      ],
+      "summaries": [
+        "navigation_2_delay/summary_0.json",
+        "navigation_2_delay/summary_1.json",
+        "navigation_2_delay/summary_2.json",
+        "navigation_2_delay/summary_3.json"
+      ]
+    },
+    {
+      "id": "navigation_2_loss",
+      "configuration": {
+        "id": "navigation_2_loss",
+        "case": "loss",
+        "source": "navigation_2",
+        "split": "test"
+      },
+      "split": "test",
+      "run_id": "run-db1c28bc7cc6-loss",
+      "source_run_id": "run-db1c28bc7cc6",
+      "source_type": "recorded_network_replay",
+      "annotation": "navigation_2_loss/evaluation.json",
+      "windows": [
+        "navigation_2_loss/window_0.json",
+        "navigation_2_loss/window_1.json",
+        "navigation_2_loss/window_2.json",
+        "navigation_2_loss/window_3.json"
+      ],
+      "summaries": [
+        "navigation_2_loss/summary_0.json",
+        "navigation_2_loss/summary_1.json",
+        "navigation_2_loss/summary_2.json",
+        "navigation_2_loss/summary_3.json"
+      ]
+    }
+  ],
+  "acceptance_accuracy_measured": false,
+  "human_annotation_review": false,
+  "plan_sha256": "3846a8aad64ec1fe16fe696c3041cd9e93f362e748a01d2a75a7ed2eb0d7fba3",
+  "limitations": [
+    "Fixed test controller, not ArduSub, in injected-fault captures.",
+    "Network replay is a software transport model, not an acoustic modem.",
+    "Replayed windows share their source run and must stay in the same split.",
+    "Test labels need a second reviewer before acceptance evaluation."
+  ],
+  "manifest_revision": "1.0.1: replay partitions aligned with original source run; raw captures unchanged"
+}

@@ -1,0 +1,33 @@
+{
+  "cases": 12,
+  "source_groups": 10,
+  "repeats_are_independent_cases": false,
+  "acceptance_accuracy_measured": false,
+  "semantic_explanation_review": "pending_human_review",
+  "methods": {
+    "rules": {
+      "correct_cases": 10,
+      "case_count": 12
+    },
+    "llm_without_rag": {
+      "correct_cases_by_majority": 4,
+      "case_count": 12,
+      "model_calls": 27,
+      "statuses": {
+        "ok": 27,
+        "insufficient_data": 9
+      },
+      "latency_mean_ms": 2779.566530111146
+    },
+    "llm_with_rag": {
+      "correct_cases_by_majority": 2,
+      "case_count": 12,
+      "model_calls": 27,
+      "statuses": {
+        "ok": 27,
+        "insufficient_data": 9
+      },
+      "latency_mean_ms": 2964.882674750066
+    }
+  }
+}

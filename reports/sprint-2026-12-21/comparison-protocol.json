@@ -1,0 +1,9 @@
+{
+  "model_calls": 54,
+  "smallest_prompt_tokens": 2905,
+  "largest_prompt_tokens": 3836,
+  "observed_previous_truncation_limit": 4098,
+  "all_prompts_below_observed_limit": true,
+  "raw_rows_available_in_dataset": true,
+  "comparison_is_acceptance_test": false
+}

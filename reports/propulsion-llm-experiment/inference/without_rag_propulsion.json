@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "run_id": "propulsion-channel-experiment",
+  "vehicle_id": "auv_01",
+  "window_id": "w0003",
+  "window": {
+    "start_s": 15.0,
+    "end_s": 20.0,
+    "clock_domain": "ros_wall"
+  },
+  "status": "ok",
+  "anomaly_type": "navigation",
+  "confidence": null,
+  "evidence": [
+    {
+      "field": "features.thrusters.horizontal_left.rpm.change",
+      "value": -0.04796700384713308
+    },
+    {
+      "field": "features.thrusters.horizontal_right.rpm.change",
+      "value": 7.935341272968799e-11
+    }
+  ],
+  "recommendations": [
+    "Check the thruster RPMs for the left and right horizontal thrusters."
+  ],
+  "rag_references": [],
+  "context": [],
+  "model": "qwen2.5:1.5b",
+  "retrieval_backend": "none",
+  "requires_operator_review": true,
+  "latency_ms": 1653.4418759997607
+}

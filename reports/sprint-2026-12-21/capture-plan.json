@@ -1,0 +1,204 @@
+[
+  {
+    "id": "normal_0.2",
+    "case": "normal_steady",
+    "command": 0.2,
+    "split": "calibration"
+  },
+  {
+    "id": "normal_0.3",
+    "case": "normal_steady",
+    "command": 0.3,
+    "split": "calibration"
+  },
+  {
+    "id": "normal_0.45",
+    "case": "normal_steady",
+    "command": 0.45,
+    "split": "calibration"
+  },
+  {
+    "id": "normal_vertical",
+    "case": "normal_steady",
+    "vertical-command": 0.2,
+    "split": "calibration"
+  },
+  {
+    "id": "normal_deceleration",
+    "case": "normal_deceleration",
+    "split": "test"
+  },
+  {
+    "id": "normal_reverse",
+    "case": "normal_reverse",
+    "split": "test"
+  },
+  {
+    "id": "navigation_0",
+    "case": "navigation_jump",
+    "navigation-size": 0.5,
+    "navigation-rate": 0.6,
+    "fault-start": 8,
+    "split": "test"
+  },
+  {
+    "id": "navigation_1",
+    "case": "navigation_jump",
+    "navigation-size": 1.5,
+    "navigation-rate": 0.6,
+    "fault-start": 12,
+    "split": "test"
+  },
+  {
+    "id": "navigation_2",
+    "case": "navigation_jump",
+    "navigation-size": 3,
+    "navigation-rate": 0.6,
+    "fault-start": 10,
+    "split": "test"
+  },
+  {
+    "id": "navigation_3",
+    "case": "navigation_ramp",
+    "navigation-size": 3,
+    "navigation-rate": 0.15,
+    "fault-start": 8,
+    "split": "test"
+  },
+  {
+    "id": "navigation_4",
+    "case": "navigation_ramp",
+    "navigation-size": 3,
+    "navigation-rate": 0.35,
+    "fault-start": 12,
+    "split": "test"
+  },
+  {
+    "id": "navigation_5",
+    "case": "navigation_recovery",
+    "navigation-size": 3,
+    "navigation-rate": 0.6,
+    "fault-start": 10,
+    "split": "test"
+  },
+  {
+    "id": "horizontal_right_stop_0",
+    "case": "propulsion_stop",
+    "thruster": "horizontal_right",
+    "vertical-command": 0.2,
+    "fault-start": 8,
+    "remaining-thrust": 0.2,
+    "split": "test"
+  },
+  {
+    "id": "horizontal_right_stop_1",
+    "case": "propulsion_stop",
+    "thruster": "horizontal_right",
+    "vertical-command": 0.2,
+    "fault-start": 12,
+    "remaining-thrust": 0.5,
+    "split": "test"
+  },
+  {
+    "id": "horizontal_right_partial_0",
+    "case": "propulsion_partial",
+    "thruster": "horizontal_right",
+    "vertical-command": 0.2,
+    "fault-start": 8,
+    "remaining-thrust": 0.2,
+    "split": "test"
+  },
+  {
+    "id": "horizontal_right_partial_1",
+    "case": "propulsion_partial",
+    "thruster": "horizontal_right",
+    "vertical-command": 0.2,
+    "fault-start": 12,
+    "remaining-thrust": 0.5,
+    "split": "test"
+  },
+  {
+    "id": "vertical_front_stop_0",
+    "case": "propulsion_stop",
+    "thruster": "vertical_front",
+    "vertical-command": 0.2,
+    "fault-start": 8,
+    "remaining-thrust": 0.2,
+    "split": "test"
+  },
+  {
+    "id": "vertical_front_stop_1",
+    "case": "propulsion_stop",
+    "thruster": "vertical_front",
+    "vertical-command": 0.2,
+    "fault-start": 12,
+    "remaining-thrust": 0.5,
+    "split": "test"
+  },
+  {
+    "id": "vertical_front_partial_0",
+    "case": "propulsion_partial",
+    "thruster": "vertical_front",
+    "vertical-command": 0.2,
+    "fault-start": 8,
+    "remaining-thrust": 0.2,
+    "split": "test"
+  },
+  {
+    "id": "vertical_front_partial_1",
+    "case": "propulsion_partial",
+    "thruster": "vertical_front",
+    "vertical-command": 0.2,
+    "fault-start": 12,
+    "remaining-thrust": 0.5,
+    "split": "test"
+  },
+  {
+    "id": "vertical_rear_stop_0",
+    "case": "propulsion_stop",
+    "thruster": "vertical_rear",
+    "vertical-command": 0.2,
+    "fault-start": 8,
+    "remaining-thrust": 0.2,
+    "split": "test"
+  },
+  {
+    "id": "vertical_rear_stop_1",
+    "case": "propulsion_stop",
+    "thruster": "vertical_rear",
+    "vertical-command": 0.2,
+    "fault-start": 12,
+    "remaining-thrust": 0.5,
+    "split": "test"
+  },
+  {
+    "id": "vertical_rear_partial_0",
+    "case": "propulsion_partial",
+    "thruster": "vertical_rear",
+    "vertical-command": 0.2,
+    "fault-start": 8,
+    "remaining-thrust": 0.2,
+    "split": "test"
+  },
+  {
+    "id": "vertical_rear_partial_1",
+    "case": "propulsion_partial",
+    "thruster": "vertical_rear",
+    "vertical-command": 0.2,
+    "fault-start": 12,
+    "remaining-thrust": 0.5,
+    "split": "test"
+  },
+  {
+    "id": "horizontal_left_stop",
+    "case": "propulsion_stop",
+    "thruster": "horizontal_left",
+    "split": "test"
+  },
+  {
+    "id": "horizontal_left_partial",
+    "case": "propulsion_partial",
+    "thruster": "horizontal_left",
+    "split": "test"
+  }
+]

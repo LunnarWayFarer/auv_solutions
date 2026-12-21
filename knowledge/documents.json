@@ -1,0 +1,30 @@
+[
+  {
+    "id": "normal-transients-v1",
+    "title": "Normal operation and thruster transients",
+    "text": "A command change can cause an RPM change without a fault. Compare the command and actual RPM over a settled interval. Signed RPM represents direction. Missing or stale measurements do not establish normal operation. Aggregate statistics can conceal brief faults; inspect the time series when necessary.",
+    "source": "docs/diagnostic-integration.md#справочные-материалы",
+    "scope": "Project test model, engineering guidance, requires review"
+  },
+  {
+    "id": "propulsion-v1",
+    "title": "Propulsion thruster RPM and command mismatch",
+    "text": "Sustained low actual RPM with a stable nonzero command can indicate a propulsion problem. First exclude reversal, saturation and startup transients. Compare the affected thruster with the others and inspect thrust. The project's command_steady_rpm assumes a 400 rad/s full-scale model; it is not an independent tachometer or a universal motor characteristic. Recommendations are inspection steps, not automatic control commands.",
+    "source": "ros2_ws/src/auv_diagnostics/auv_diagnostics/monitoring.py",
+    "scope": "Stonefish project thruster configuration only"
+  },
+  {
+    "id": "navigation-v1",
+    "title": "Navigation position drift and prediction residual",
+    "text": "Navigation drift requires an independent position or motion reference. Displacement by itself is not evidence of drift. Ground truth from Stonefish is kept for evaluation and must not be supplied to the diagnostic model. Without a valid independent prediction residual or other consistent evidence, do not claim a navigation fault. Check timestamps, coordinate frames, DVL availability and IMU freshness.",
+    "source": "docs/stonefish-integration.md",
+    "scope": "Simulation evaluation and input limitations"
+  },
+  {
+    "id": "communication-v1",
+    "title": "Communication packet loss latency and unreachable nodes",
+    "text": "Use sent and uniquely received packet counts to estimate delivery ratio and loss. Measure latency from send and receive timestamps in one clock domain. A node timeout only establishes unreachability; it cannot distinguish node failure from a broken link. Compare per-link observations and recovery events. Software replay does not validate an acoustic propagation model, routing protocol or DTN.",
+    "source": "ros2_ws/src/auv_diagnostics/auv_diagnostics/network.py",
+    "scope": "Logical delivery tests only"
+  }
+]

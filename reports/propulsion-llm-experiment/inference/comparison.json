@@ -1,0 +1,36 @@
+{
+  "independent_scenarios": 1,
+  "control_windows": 2,
+  "results": [
+    {
+      "window_id": "w0001",
+      "expected_class": "normal",
+      "threshold": "normal",
+      "rag": "propulsion",
+      "rag_status": "ok",
+      "rag_correct": false,
+      "rag_latency_ms": 6380.676961999598,
+      "without_rag": "navigation",
+      "without_rag_status": "ok",
+      "without_rag_correct": false,
+      "without_rag_latency_ms": 1285.5310009999812
+    },
+    {
+      "window_id": "w0003",
+      "expected_class": "propulsion",
+      "threshold": "propulsion",
+      "rag": "propulsion",
+      "rag_status": "ok",
+      "rag_correct": true,
+      "rag_latency_ms": 3440.87700099999,
+      "without_rag": "navigation",
+      "without_rag_status": "ok",
+      "without_rag_correct": false,
+      "without_rag_latency_ms": 1653.4418759997607
+    }
+  ],
+  "acceptance_accuracy_measured": false,
+  "llm_inference_tested": true,
+  "retrieval_backend": "lexical",
+  "chroma_tested": false
+}

@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "integration_contract": true,
+    "integration_completed_without_error": true,
+    "llm_contract": true,
+    "llm_completed_without_error": true
+  },
+  "real_ollama": true,
+  "model": "qwen2.5:1.5b",
+  "colleague_full_agent": false,
+  "quality_evaluation": false
+}

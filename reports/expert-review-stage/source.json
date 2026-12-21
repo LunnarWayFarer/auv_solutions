@@ -1,0 +1,13 @@
+{
+  "input": "reports/ardusub-stage/integration-5f283775aba9/telemetry_window_1.json",
+  "sha256": "777a3c36ffdc053a7dd4b7dc174f93a722cdf794489b753f4d41a93f562d4ae0",
+  "scope": "Recorded Stonefish window; recomputed monitoring and logical network replay",
+  "navigation_reference": {
+    "valid": true,
+    "mean": 0.02066561106411956,
+    "min": 0.0,
+    "max": 0.04032664082168039,
+    "change": 0.021177625067420238,
+    "unit": "m"
+  }
+}

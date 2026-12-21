@@ -5,6 +5,7 @@ RUN python3 -c 'import pytest' && command -v colcon
 WORKDIR /workspace
 COPY ros2_ws/src /workspace/ros2_ws/src
 COPY scripts /workspace/scripts
+COPY knowledge /workspace/knowledge
 RUN source /opt/ros/humble/setup.bash && cd ros2_ws && colcon build
 COPY docker/entrypoint.sh /project-entrypoint.sh
 ENTRYPOINT ["bash", "/project-entrypoint.sh"]

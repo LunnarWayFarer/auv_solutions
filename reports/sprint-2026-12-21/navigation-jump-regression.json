@@ -1,0 +1,103 @@
+{
+  "fault_start_s": 12,
+  "correct_control_window": "w0002",
+  "original_captures_preserved": true,
+  "results": [
+    {
+      "window_id": "w0000",
+      "window": {
+        "start_s": 0.0,
+        "end_s": 5.0,
+        "clock_domain": "ros_wall"
+      },
+      "old": {
+        "valid": true,
+        "mean": 0.027373615986149038,
+        "min": 0.0,
+        "max": 0.055524810315891786,
+        "change": 0.018566860333572452,
+        "unit": "m"
+      },
+      "corrected": {
+        "valid": true,
+        "mean": 0.027373615986149038,
+        "min": 0.0,
+        "max": 0.055524810315891786,
+        "change": 0.018566860333572452,
+        "unit": "m"
+      }
+    },
+    {
+      "window_id": "w0001",
+      "window": {
+        "start_s": 5.0,
+        "end_s": 10.0,
+        "clock_domain": "ros_wall"
+      },
+      "old": {
+        "valid": true,
+        "mean": 0.034825488301064425,
+        "min": 0.0,
+        "max": 0.05441927113376031,
+        "change": 0.04990118013486729,
+        "unit": "m"
+      },
+      "corrected": {
+        "valid": true,
+        "mean": 0.02810351072724602,
+        "min": 0.016426611712338297,
+        "max": 0.04393587351930611,
+        "change": -0.013988012301621663,
+        "unit": "m"
+      }
+    },
+    {
+      "window_id": "w0002",
+      "window": {
+        "start_s": 10.0,
+        "end_s": 15.0,
+        "clock_domain": "ros_wall"
+      },
+      "old": {
+        "valid": true,
+        "mean": 1.7457174236927673,
+        "min": 0.0,
+        "max": 3.017033757043434,
+        "change": 2.998702892673677,
+        "unit": "m"
+      },
+      "corrected": {
+        "valid": true,
+        "mean": 1.7395500628498433,
+        "min": 0.014148698656959516,
+        "max": 2.997690179011942,
+        "change": 2.955384180542383,
+        "unit": "m"
+      }
+    },
+    {
+      "window_id": "w0003",
+      "window": {
+        "start_s": 15.0,
+        "end_s": 20.0,
+        "clock_domain": "ros_wall"
+      },
+      "old": {
+        "valid": true,
+        "mean": 0.018935347014211325,
+        "min": 0.0,
+        "max": 0.03828139189365626,
+        "change": 0.006138152267249033,
+        "unit": "m"
+      },
+      "corrected": {
+        "valid": true,
+        "mean": 2.980255677875914,
+        "min": 2.9590416756069553,
+        "max": 3.0021212940782034,
+        "change": 0.0010752871144492637,
+        "unit": "m"
+      }
+    }
+  ]
+}
