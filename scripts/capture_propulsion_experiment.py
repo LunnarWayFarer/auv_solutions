@@ -195,6 +195,7 @@ def main():
         control = f'w{int(onset//5):04}'
         write_json(args.output/'labels.json', {
             'fault_start_s': None if kind == 'normal' else onset,
+            'fault_end_s': onset+6 if args.case == 'navigation_recovery' else None,
             'fault_type': kind, 'case': args.case,
             'component': args.thruster if kind == 'propulsion' else
                          ('navigation_estimate' if kind == 'navigation' else None),

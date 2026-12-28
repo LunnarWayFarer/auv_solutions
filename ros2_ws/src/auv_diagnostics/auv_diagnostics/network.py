@@ -33,6 +33,7 @@ class Channel:
         self.serial += 1
         dropped = not self.available(sender, receiver) or self.random.random() < self.loss
         self.truth.append({'stamp_s': now, 'sequence': packet['sequence'],
+                           'sender': sender, 'receiver': receiver,
                            'event': 'dropped' if dropped else 'sent'})
         if not dropped:
             delay = max(0, self.delay_s + self.random.uniform(-self.jitter_s, self.jitter_s))
@@ -48,6 +49,7 @@ class Channel:
                                'packet': packet})
             else:
                 self.truth.append({'stamp_s': due, 'sequence': packet['sequence'],
+                                   'sender': sender, 'receiver': receiver,
                                    'event': 'dropped_in_flight'})
         return output
 
@@ -134,7 +136,8 @@ def replay(packets, *, seed=1, delay_s=0.1, loss=0.0, jitter_s=0.0,
             'evaluation_events': channel.truth}
 
 
-def replay_network(packets, changes=(), *, seed=1, delay_s=0.1, loss=0.0, jitter_s=0.0):
+def replay_network(packets, changes=(), *, seed=1, delay_s=0.1, loss=0.0, jitter_s=0.0,
+                   discover_nodes=False):
     """Несколько логических узлов и направленных связей, без физики акустики и DTN."""
     if not packets:
         raise ValueError('No packets')
@@ -152,7 +155,8 @@ def replay_network(packets, changes=(), *, seed=1, delay_s=0.1, loss=0.0, jitter
     # Наблюдения разделены по приёмникам. sequence уникален у отправителя для приёмника.
     for packet in pending:
         observer = receivers.setdefault(packet['receiver'], Observer())
-        observer.expect(packet['sender'], packet['sent_s'])
+        if not discover_nodes:
+            observer.expect(packet['sender'], packet['sent_s'])
     end = max(p['sent_s'] for p in pending)
     duration = max([end] + [e['stamp_s'] for e in changes])+delay_s+jitter_s+0.1
     index = change_index = 0
@@ -173,7 +177,13 @@ def replay_network(packets, changes=(), *, seed=1, delay_s=0.1, loss=0.0, jitter
             channel.send(packet['sender'], packet['receiver'], packet, packet['sent_s'])
             index += 1
         for delivery in channel.receive(now):
-            if receivers[delivery['receiver']].accept(delivery):
+            observer = receivers[delivery['receiver']]
+            if discover_nodes and delivery['sender'] not in observer.started:
+                observer.expect(delivery['sender'], delivery['received_s'])
+                observer.events.append({'stamp_s': delivery['received_s'],
+                                        'node': delivery['sender'], 'event': 'node_discovered',
+                                        'reason': 'first_received_packet'})
+            if observer.accept(delivery):
                 delivered.append(delivery)
         if now <= end:
             for observer in receivers.values():

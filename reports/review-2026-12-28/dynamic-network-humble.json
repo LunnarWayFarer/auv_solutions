@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "healthy_pdr_one": true,
+    "join_observed_after_first_packet": true,
+    "silence_and_return_observed": true,
+    "no_premature_absence_alarm": true,
+    "asymmetric_loss_is_directional": true,
+    "node_outage_affects_both_directions": true,
+    "observation_does_not_claim_root_cause": true
+  },
+  "acoustic_physics_tested": false,
+  "physical_multi_auv_tested": false,
+  "existing_diagnostic_input_schema_changed": false
+}

@@ -12,6 +12,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'ros2_ws/src/auv_diagnostics'))
 
 from auv_diagnostics.diagnostic import validate_summary  # noqa: E402
+from auv_diagnostics.annotations import window_annotation  # noqa: E402
 from auv_diagnostics.integration_agent import validate_report  # noqa: E402
 from auv_diagnostics.monitoring import summarize, write_json  # noqa: E402
 from auv_diagnostics.navigation import NavigationTracker  # noqa: E402
@@ -68,8 +69,8 @@ def main():
                          'split': split, 'window_id': window['window_id'],
                          'start_s': window['window']['start_s'], 'end_s': window['window']['end_s'],
                          'fault_start_s': label.get('fault_start_s'),
-                         'expected_event': label.get('window_labels', {}).get(window['window_id'],
-                                                                               label['fault_type']),
+                         'expected_event': window_annotation(label,
+                             window['window']['start_s'], window['window']['end_s'])['primary_class'],
                          'component': label.get('component'),
                          'review_status': 'pending_second_reviewer',
                          'diagnosis_review': '', 'recommendation_review': '', 'comment': ''})

@@ -1,0 +1,38 @@
+{
+  "1. pnst_521-2021.pdf": {
+    "sha256": "9d86b224f2ea3a7b1a4fce029e3bc355b51a3a90232d3bf13bcd154366cacd27",
+    "bytes": 572266
+  },
+  "2. pnst_522-2021.pdf": {
+    "sha256": "0f679cfac0547422adb2a78982cea26b89b0c3d92817d3d0e3359370f0073b2f",
+    "bytes": 581866
+  },
+  "3. pnst_652-2022.pdf": {
+    "sha256": "202bf308fd2738bb31c372141635277455dc95508ee25310de65aa498d66c1e6",
+    "bytes": 368023
+  },
+  "4. pnst_653-2022.pdf": {
+    "sha256": "32f31dafad2ce4a75ba2205c82ddac72362e95bcb737c92b72268ff4113360f5",
+    "bytes": 275814
+  },
+  "Project2600_Independent_Check.xlsx": {
+    "sha256": "0cba5d127d5ff5de2791ee107b743bba55e321eec4fc0e66af6c040f7725c100",
+    "bytes": 23085
+  },
+  "Project2600_Diagnostic_Agent_Evaluation_RU.pdf": {
+    "sha256": "b3ddfffc15a597dc13a1581c50e2e3b5325217ea46b73b12c4fd47bddbeefce0",
+    "bytes": 85341
+  },
+  "Project2600_Diagnostic_Agent_Evaluation_EN.pdf": {
+    "sha256": "65bf4a8dec1b7e1ba71c72333f6b76ff4f723827307c9f7fc9de3c3cde00275f",
+    "bytes": 73268
+  },
+  "project2600_raw_windows_128.zip": {
+    "sha256": "3d0a3827d8f1eed18bb72faeeb966e405cb80518340511cbad88e01646d7aa42",
+    "bytes": 22959243
+  },
+  "tz-2026-12-22.pdf": {
+    "sha256": "3bddeae26830e076a86ab22d3f0ecc74da34c2c6b5a6e50fded2f93d681ad9ac",
+    "bytes": 897610
+  }
+}

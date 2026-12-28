@@ -1,0 +1,2001 @@
+{
+  "scope": "automatic_consistency_only_not_independent_human_review",
+  "workbook_sha256": "0cba5d127d5ff5de2791ee107b743bba55e321eec4fc0e66af6c040f7725c100",
+  "dataset_zip_sha256": "3d0a3827d8f1eed18bb72faeeb966e405cb80518340511cbad88e01646d7aa42",
+  "source_file_comparison": {
+    "raw_windows_identical": 128,
+    "summaries_identical": 128,
+    "annotations_or_manifest_identical": 30,
+    "annotations_or_manifest_different": 4
+  },
+  "annotation_changes": [
+    {
+      "file": "normal_0.3_link_outage/evaluation.json",
+      "changes": {
+        "window_labels": {
+          "original": null,
+          "received": {
+            "w0000": "normal",
+            "w0001": "normal",
+            "w0002": "communication",
+            "w0003": "communication"
+          }
+        }
+      }
+    },
+    {
+      "file": "normal_0.3_node_outage/evaluation.json",
+      "changes": {
+        "window_labels": {
+          "original": null,
+          "received": {
+            "w0000": "normal",
+            "w0001": "normal",
+            "w0002": "communication",
+            "w0003": "communication"
+          }
+        }
+      }
+    }
+  ],
+  "window_count": 128,
+  "source_groups": 26,
+  "case_count": 32,
+  "label_counts": {
+    "normal": 60,
+    "navigation": 14,
+    "propulsion": 34,
+    "communication": 20
+  },
+  "transition_windows": 21,
+  "workbook_label_mismatches": [],
+  "human_label_cells_filled": 0,
+  "human_score_cells_filled": 0,
+  "explanation_sets": 14,
+  "explanation_texts": 42,
+  "human_inputs_modified": false,
+  "model_ratings_generated": false,
+  "raw_agent_v31_predictions_available": false,
+  "windows": [
+    {
+      "case_id": "normal_0.2",
+      "source_run_id": "run-35e64db4a86f",
+      "run_id": "run-35e64db4a86f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.2",
+      "source_run_id": "run-35e64db4a86f",
+      "run_id": "run-35e64db4a86f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.2",
+      "source_run_id": "run-35e64db4a86f",
+      "run_id": "run-35e64db4a86f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.2",
+      "source_run_id": "run-35e64db4a86f",
+      "run_id": "run-35e64db4a86f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.3",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.3",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.3",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.3",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.45",
+      "source_run_id": "run-599089f3c9c2",
+      "run_id": "run-599089f3c9c2",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.45",
+      "source_run_id": "run-599089f3c9c2",
+      "run_id": "run-599089f3c9c2",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.45",
+      "source_run_id": "run-599089f3c9c2",
+      "run_id": "run-599089f3c9c2",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_0.45",
+      "source_run_id": "run-599089f3c9c2",
+      "run_id": "run-599089f3c9c2",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_vertical",
+      "source_run_id": "run-39f1f2d267eb",
+      "run_id": "run-39f1f2d267eb",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_vertical",
+      "source_run_id": "run-39f1f2d267eb",
+      "run_id": "run-39f1f2d267eb",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_vertical",
+      "source_run_id": "run-39f1f2d267eb",
+      "run_id": "run-39f1f2d267eb",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_vertical",
+      "source_run_id": "run-39f1f2d267eb",
+      "run_id": "run-39f1f2d267eb",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_deceleration",
+      "source_run_id": "run-243e75381f80",
+      "run_id": "run-243e75381f80",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_deceleration",
+      "source_run_id": "run-243e75381f80",
+      "run_id": "run-243e75381f80",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_deceleration",
+      "source_run_id": "run-243e75381f80",
+      "run_id": "run-243e75381f80",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_deceleration",
+      "source_run_id": "run-243e75381f80",
+      "run_id": "run-243e75381f80",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_reverse",
+      "source_run_id": "run-a14f20c6b960",
+      "run_id": "run-a14f20c6b960",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_reverse",
+      "source_run_id": "run-a14f20c6b960",
+      "run_id": "run-a14f20c6b960",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_reverse",
+      "source_run_id": "run-a14f20c6b960",
+      "run_id": "run-a14f20c6b960",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "normal_reverse",
+      "source_run_id": "run-a14f20c6b960",
+      "run_id": "run-a14f20c6b960",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": null
+    },
+    {
+      "case_id": "navigation_0",
+      "source_run_id": "run-2a6aad221330",
+      "run_id": "run-2a6aad221330",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_0",
+      "source_run_id": "run-2a6aad221330",
+      "run_id": "run-2a6aad221330",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_0",
+      "source_run_id": "run-2a6aad221330",
+      "run_id": "run-2a6aad221330",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_0",
+      "source_run_id": "run-2a6aad221330",
+      "run_id": "run-2a6aad221330",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_1",
+      "source_run_id": "run-94211a0f5467",
+      "run_id": "run-94211a0f5467",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_1",
+      "source_run_id": "run-94211a0f5467",
+      "run_id": "run-94211a0f5467",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_1",
+      "source_run_id": "run-94211a0f5467",
+      "run_id": "run-94211a0f5467",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_1",
+      "source_run_id": "run-94211a0f5467",
+      "run_id": "run-94211a0f5467",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_2",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_2",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_2",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_2",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_3",
+      "source_run_id": "run-6cd7976bcca6",
+      "run_id": "run-6cd7976bcca6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_3",
+      "source_run_id": "run-6cd7976bcca6",
+      "run_id": "run-6cd7976bcca6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_3",
+      "source_run_id": "run-6cd7976bcca6",
+      "run_id": "run-6cd7976bcca6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_3",
+      "source_run_id": "run-6cd7976bcca6",
+      "run_id": "run-6cd7976bcca6",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "navigation_4",
+      "source_run_id": "run-a305fc251075",
+      "run_id": "run-a305fc251075",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_4",
+      "source_run_id": "run-a305fc251075",
+      "run_id": "run-a305fc251075",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_4",
+      "source_run_id": "run-a305fc251075",
+      "run_id": "run-a305fc251075",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_4",
+      "source_run_id": "run-a305fc251075",
+      "run_id": "run-a305fc251075",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "navigation_5",
+      "source_run_id": "run-3cea25d6a891",
+      "run_id": "run-3cea25d6a891",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_5",
+      "source_run_id": "run-3cea25d6a891",
+      "run_id": "run-3cea25d6a891",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_5",
+      "source_run_id": "run-3cea25d6a891",
+      "run_id": "run-3cea25d6a891",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "navigation_5",
+      "source_run_id": "run-3cea25d6a891",
+      "run_id": "run-3cea25d6a891",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "navigation",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "navigation": 0.2
+      },
+      "transition_window": true,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 10.0
+    },
+    {
+      "case_id": "horizontal_right_stop_0",
+      "source_run_id": "run-6ed056f1dd48",
+      "run_id": "run-6ed056f1dd48",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_stop_0",
+      "source_run_id": "run-6ed056f1dd48",
+      "run_id": "run-6ed056f1dd48",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_stop_0",
+      "source_run_id": "run-6ed056f1dd48",
+      "run_id": "run-6ed056f1dd48",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_stop_0",
+      "source_run_id": "run-6ed056f1dd48",
+      "run_id": "run-6ed056f1dd48",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_stop_1",
+      "source_run_id": "run-831188b95947",
+      "run_id": "run-831188b95947",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_stop_1",
+      "source_run_id": "run-831188b95947",
+      "run_id": "run-831188b95947",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_stop_1",
+      "source_run_id": "run-831188b95947",
+      "run_id": "run-831188b95947",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_stop_1",
+      "source_run_id": "run-831188b95947",
+      "run_id": "run-831188b95947",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_partial_0",
+      "source_run_id": "run-9a95989bef07",
+      "run_id": "run-9a95989bef07",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_partial_0",
+      "source_run_id": "run-9a95989bef07",
+      "run_id": "run-9a95989bef07",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_partial_0",
+      "source_run_id": "run-9a95989bef07",
+      "run_id": "run-9a95989bef07",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_partial_0",
+      "source_run_id": "run-9a95989bef07",
+      "run_id": "run-9a95989bef07",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "horizontal_right_partial_1",
+      "source_run_id": "run-43266e07990f",
+      "run_id": "run-43266e07990f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_partial_1",
+      "source_run_id": "run-43266e07990f",
+      "run_id": "run-43266e07990f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_partial_1",
+      "source_run_id": "run-43266e07990f",
+      "run_id": "run-43266e07990f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_right_partial_1",
+      "source_run_id": "run-43266e07990f",
+      "run_id": "run-43266e07990f",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_stop_0",
+      "source_run_id": "run-87548b9646b5",
+      "run_id": "run-87548b9646b5",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_stop_0",
+      "source_run_id": "run-87548b9646b5",
+      "run_id": "run-87548b9646b5",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_stop_0",
+      "source_run_id": "run-87548b9646b5",
+      "run_id": "run-87548b9646b5",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_stop_0",
+      "source_run_id": "run-87548b9646b5",
+      "run_id": "run-87548b9646b5",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_stop_1",
+      "source_run_id": "run-82baefacf45b",
+      "run_id": "run-82baefacf45b",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_stop_1",
+      "source_run_id": "run-82baefacf45b",
+      "run_id": "run-82baefacf45b",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_stop_1",
+      "source_run_id": "run-82baefacf45b",
+      "run_id": "run-82baefacf45b",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_stop_1",
+      "source_run_id": "run-82baefacf45b",
+      "run_id": "run-82baefacf45b",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_partial_0",
+      "source_run_id": "run-fc3ead10382a",
+      "run_id": "run-fc3ead10382a",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_partial_0",
+      "source_run_id": "run-fc3ead10382a",
+      "run_id": "run-fc3ead10382a",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_partial_0",
+      "source_run_id": "run-fc3ead10382a",
+      "run_id": "run-fc3ead10382a",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_partial_0",
+      "source_run_id": "run-fc3ead10382a",
+      "run_id": "run-fc3ead10382a",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_front_partial_1",
+      "source_run_id": "run-e46572473d14",
+      "run_id": "run-e46572473d14",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_partial_1",
+      "source_run_id": "run-e46572473d14",
+      "run_id": "run-e46572473d14",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_partial_1",
+      "source_run_id": "run-e46572473d14",
+      "run_id": "run-e46572473d14",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_front_partial_1",
+      "source_run_id": "run-e46572473d14",
+      "run_id": "run-e46572473d14",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_stop_0",
+      "source_run_id": "run-49a714bf9749",
+      "run_id": "run-49a714bf9749",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_stop_0",
+      "source_run_id": "run-49a714bf9749",
+      "run_id": "run-49a714bf9749",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_stop_0",
+      "source_run_id": "run-49a714bf9749",
+      "run_id": "run-49a714bf9749",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_stop_0",
+      "source_run_id": "run-49a714bf9749",
+      "run_id": "run-49a714bf9749",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_stop_1",
+      "source_run_id": "run-b2c45f5a4435",
+      "run_id": "run-b2c45f5a4435",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_stop_1",
+      "source_run_id": "run-b2c45f5a4435",
+      "run_id": "run-b2c45f5a4435",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_stop_1",
+      "source_run_id": "run-b2c45f5a4435",
+      "run_id": "run-b2c45f5a4435",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_stop_1",
+      "source_run_id": "run-b2c45f5a4435",
+      "run_id": "run-b2c45f5a4435",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_partial_0",
+      "source_run_id": "run-52acc19c9754",
+      "run_id": "run-52acc19c9754",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_partial_0",
+      "source_run_id": "run-52acc19c9754",
+      "run_id": "run-52acc19c9754",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.4
+      },
+      "transition_window": true,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_partial_0",
+      "source_run_id": "run-52acc19c9754",
+      "run_id": "run-52acc19c9754",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_partial_0",
+      "source_run_id": "run-52acc19c9754",
+      "run_id": "run-52acc19c9754",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 8.0
+    },
+    {
+      "case_id": "vertical_rear_partial_1",
+      "source_run_id": "run-0fe118433df3",
+      "run_id": "run-0fe118433df3",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_partial_1",
+      "source_run_id": "run-0fe118433df3",
+      "run_id": "run-0fe118433df3",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_partial_1",
+      "source_run_id": "run-0fe118433df3",
+      "run_id": "run-0fe118433df3",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "vertical_rear_partial_1",
+      "source_run_id": "run-0fe118433df3",
+      "run_id": "run-0fe118433df3",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12.0
+    },
+    {
+      "case_id": "horizontal_left_stop",
+      "source_run_id": "run-571402fe8bca",
+      "run_id": "run-571402fe8bca",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_stop",
+      "source_run_id": "run-571402fe8bca",
+      "run_id": "run-571402fe8bca",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_stop",
+      "source_run_id": "run-571402fe8bca",
+      "run_id": "run-571402fe8bca",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_stop",
+      "source_run_id": "run-571402fe8bca",
+      "run_id": "run-571402fe8bca",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_partial",
+      "source_run_id": "run-e46186e8dde8",
+      "run_id": "run-e46186e8dde8",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_partial",
+      "source_run_id": "run-e46186e8dde8",
+      "run_id": "run-e46186e8dde8",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_partial",
+      "source_run_id": "run-e46186e8dde8",
+      "run_id": "run-e46186e8dde8",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "horizontal_left_partial",
+      "source_run_id": "run-e46186e8dde8",
+      "run_id": "run-e46186e8dde8",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "propulsion",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "propulsion": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 10
+    },
+    {
+      "case_id": "normal_0.3_delay",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_delay",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_delay",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_delay",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_loss",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_loss",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_loss",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_loss",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "normal_0.3_link_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-link_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_link_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-link_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_link_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-link_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_link_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-link_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 0.2
+      },
+      "transition_window": true,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_node_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-node_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_node_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-node_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "normal",
+      "secondary_classes": [],
+      "fault_fraction": {},
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_node_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-node_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 0.6
+      },
+      "transition_window": true,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "normal_0.3_node_outage",
+      "source_run_id": "run-1a664c8a4440",
+      "run_id": "run-1a664c8a4440-node_outage",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 0.2
+      },
+      "transition_window": true,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 12
+    },
+    {
+      "case_id": "navigation_2_delay",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_delay",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_delay",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "communication",
+      "secondary_classes": [
+        "navigation"
+      ],
+      "fault_fraction": {
+        "communication": 1.0,
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_delay",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-delay",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "communication",
+      "secondary_classes": [
+        "navigation"
+      ],
+      "fault_fraction": {
+        "communication": 1.0,
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_loss",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0000",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_loss",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0001",
+      "primary_class": "communication",
+      "secondary_classes": [],
+      "fault_fraction": {
+        "communication": 1.0
+      },
+      "transition_window": false,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_loss",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0002",
+      "primary_class": "communication",
+      "secondary_classes": [
+        "navigation"
+      ],
+      "fault_fraction": {
+        "communication": 1.0,
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "fault_start_s": 0
+    },
+    {
+      "case_id": "navigation_2_loss",
+      "source_run_id": "run-db1c28bc7cc6",
+      "run_id": "run-db1c28bc7cc6-loss",
+      "vehicle_id": "auv_01",
+      "window_id": "w0003",
+      "primary_class": "communication",
+      "secondary_classes": [
+        "navigation"
+      ],
+      "fault_fraction": {
+        "communication": 1.0,
+        "navigation": 1.0
+      },
+      "transition_window": false,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "fault_start_s": 0
+    }
+  ]
+}
