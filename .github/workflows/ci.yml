@@ -16,6 +16,12 @@ jobs:
         env:
           PYTHONPATH: ros2_ws/src/auv_diagnostics
         run: python -m unittest discover -s ros2_ws/src/auv_diagnostics/test -v
+      - name: Directed logical network scenarios
+        run: python scripts/check_dynamic_network.py --output artifacts/dynamic-network
+      - uses: actions/upload-artifact@v4
+        with:
+          name: logical-network-reports
+          path: artifacts/dynamic-network/
   ros2:
     runs-on: ubuntu-22.04
     steps:

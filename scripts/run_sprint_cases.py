@@ -11,6 +11,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'ros2_ws/src/auv_diagnostics'))
 
 from auv_diagnostics.integration_agent import DiagnosticAgentIntegration  # noqa: E402
+from auv_diagnostics.annotations import window_labels  # noqa: E402
 from auv_diagnostics.monitoring import summarize, write_json  # noqa: E402
 from auv_diagnostics.navigation import NavigationTracker  # noqa: E402
 from auv_diagnostics.network import replay  # noqa: E402
@@ -97,6 +98,8 @@ def record(directory, config, windows, annotation, source_run, source_type):
         write_json(directory/f'summary_{index}.json', summary)
         write_json(directory/f'report_{index}.json', report)
         reports.append({'window_id': value['window_id'], 'report': report, 'log': log})
+    annotation = copy.deepcopy(annotation)
+    annotation['window_labels'] = window_labels(annotation, windows)
     write_json(directory/'evaluation.json', annotation)
     write_json(directory/'reports.json', reports)
     return {'id': config['id'], 'configuration': config, 'split': config['split'],

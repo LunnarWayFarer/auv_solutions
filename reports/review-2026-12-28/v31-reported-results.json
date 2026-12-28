@@ -1,0 +1,13 @@
+{
+  "status": "reported_by_author_not_recomputed_from_v31_predictions",
+  "source": "Project2600_Diagnostic_Agent_Evaluation_RU.pdf",
+  "windows": 128,
+  "correct": 112,
+  "normal_windows": 60,
+  "fault_cases": 26,
+  "detected_fault_cases": 25,
+  "fpr_count": 0,
+  "raw_v31_predictions_received": false,
+  "v31_code_received": false,
+  "human_annotation_review_complete": false
+}

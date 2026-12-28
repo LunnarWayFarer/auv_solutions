@@ -1,0 +1,9 @@
+{
+  "blinded_sets": 14,
+  "candidate_texts": 42,
+  "models_selected": [],
+  "model_ratings_generated": false,
+  "human_ratings_generated": false,
+  "workbook_modified": false,
+  "command": "python3 scripts/prepare_judge_review.py --workbook /path/Project2600_Independent_Check.xlsx --output artifacts/new-judge-jobs"
+}

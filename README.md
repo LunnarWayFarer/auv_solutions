@@ -105,3 +105,5 @@ docker run --rm auv-week1 bash -c 'cd /workspace/ros2_ws && colcon test --return
 GitHub Actions настроен на Ruff, unittest, сборку контейнера, colcon test и передачу сообщений через ROS2. Результат конкретного запуска проверяется на вкладке Actions.
 
 [Новая серия прогонов и интеграционные проверки](docs/sprint-2026-12-21.md). Результаты и ограничения сохранены в `reports/sprint-2026-12-21/`.
+
+[Сверка отчёта v3.1, независимой проверки и ТЗ от 22.12.2026](docs/review-2026-12-28.md). Результаты — в `reports/review-2026-12-28/`.
